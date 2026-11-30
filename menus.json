@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:44:09+01:00",
+ "updated": "2026-11-30T09:43:47+01:00",
  "week": 49,
  "restaurants": {
   "bredbar": {
@@ -9,8 +9,13 @@
      "dishes": [
       {
        "t": "kott",
-       "n": "Wallenbergare med skirat smör, lingon, mos och gröna ärtor",
-       "en": "Wallenbergare (veal patty) with melted butter, lingonberries, mashed potatoes and green peas"
+       "n": "Mix-grill med kycklingfilé, bacon, fläsknoisett, bea, rödvinsås och rösti potatis",
+       "en": "Mixed grill with chicken fillet, bacon, pork noisette, béarnaise, red wine sauce and rösti potatoes"
+      },
+      {
+       "t": "kott",
+       "n": "Kalvfärsmedaljonger med lingongräddsås, pressgurka och mos",
+       "en": "Veal mince medallions with lingonberry cream sauce, pressgurka (Swedish pickled cucumber salad) and mashed potatoes"
       },
       {
        "t": "kott",
@@ -18,14 +23,9 @@
        "en": "Beef stroganoff with sour cream, basmati rice and pickled cucumber"
       },
       {
-       "t": "kott",
-       "n": "Fläsknoisetter \"black och white\" med bea, rödvinsås, grön sparris och stekt potatis",
-       "en": "Pork noisettes \"black and white\" with béarnaise, red wine sauce, green asparagus and fried potatoes"
-      },
-      {
        "t": "fisk",
-       "n": "Stekt panerad spättafilé med dansk remouladsås och dillslungad potatis",
-       "en": "Fried breaded plaice fillet with Danish remoulade sauce and dill-tossed potatoes"
+       "n": "Stekt panerad spättafilé med västkuströra och dillslungad potatis",
+       "en": "Fried breaded plaice fillet with västkuströra (West Coast shrimp and mayonnaise salad) and dill-tossed potatoes"
       },
       {
        "t": "veg",
