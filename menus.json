@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:05:04+01:00",
+ "updated": "2026-12-01T00:06:34+01:00",
  "week": 49,
  "restaurants": {
   "bredbar": {
@@ -35,6 +35,37 @@
      ],
      "extra": "Dagens extra: IDAG BJUDS DET PÅ BREDBARS HEMLAGADE MJUKA KAKOR. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145kr.",
      "extra_en": "Today's extra: TODAY WE'RE SERVING BREDBAR'S HOMEMADE SOFT COOKIES. Tip: Health plate with chicken/falafel, hummus, mint yoghurt, egg, pomegranate etc., 145 SEK."
+    },
+    "2026-12-01": {
+     "dishes": [
+      {
+       "t": "kott",
+       "n": "Raggmunk och fläsk serveras med lingon - alternativt löksås och kokt potatis",
+       "en": "Raggmunk (Swedish potato pancake) and pork served with lingonberries, or alternatively onion sauce and boiled potatoes"
+      },
+      {
+       "t": "kott",
+       "n": "Kalvfärsmedaljonger med lingongräddsås, pressgurka och mos",
+       "en": "Veal mince medallions with lingonberry cream sauce, pressgurka (Swedish pickled cucumber salad) and mashed potatoes"
+      },
+      {
+       "t": "kott",
+       "n": "Fransk oxgryta \"bouef bourguignon\" med basmatiris",
+       "en": "French beef stew \"boeuf bourguignon\" with basmati rice"
+      },
+      {
+       "t": "fisk",
+       "n": "Ugnsbakad färsk koljafilé med skirat smör, rödbetor, kapris och mos",
+       "en": "Oven-baked fresh haddock fillet with melted butter, beetroot, capers and mash"
+      },
+      {
+       "t": "veg",
+       "n": "* Halloumi raggmunk serveras med lingonkeso och mixsallad",
+       "en": "* Halloumi raggmunk (Swedish potato pancake) served with lingonberry cottage cheese and mixed salad"
+      }
+     ],
+     "extra": "Dagens extra: IDAG BJUDS DET PÅ BREDBARS HEMLAGADE MJUKA KAKOR. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145 kr.",
+     "extra_en": "Today's extra: TODAY BREDBAR TREATS YOU TO THEIR HOMEMADE SOFT COOKIES. Tip: Health plate with chicken/falafel, hummus, mint yoghurt, egg, pomegranate etc., 145 SEK."
     }
    }
   },
@@ -359,7 +390,8 @@
    }
   },
   "kitchenclub": {
-   "status": "ok",
+   "status": "fel",
+   "note": "Dagens meny syns inte än",
    "days": {
     "2026-11-30": {
      "dishes": [
