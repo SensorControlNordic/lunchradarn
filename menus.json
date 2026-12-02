@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T06:01:12+01:00",
+ "updated": "2026-12-02T06:43:44+01:00",
  "week": 49,
  "restaurants": {
   "bredbar": {
@@ -71,23 +71,28 @@
      "dishes": [
       {
        "t": "kott",
-       "n": "Krispig pankopanerad kycklingschnitzel med rödvinssås, coleslaw och stekt potatis"
+       "n": "Krispig pankopanerad kycklingschnitzel med rödvinssås, coleslaw och stekt potatis",
+       "en": "Crispy panko-breaded chicken schnitzel with red wine sauce, coleslaw and fried potatoes"
       },
       {
        "t": "kott",
-       "n": "Bredbars högrevsburgare med passande tillbehör och klyftpotatis"
+       "n": "Bredbars högrevsburgare med passande tillbehör och klyftpotatis",
+       "en": "Bredbars high-rib beef burger with matching accompaniments and potato wedges"
       },
       {
        "t": "kott",
-       "n": "Hemlagad lasagne al forno med tomatsås och grana padano"
+       "n": "Hemlagad lasagne al forno med tomatsås och grana padano",
+       "en": "Homemade lasagne al forno with tomato sauce and grana padano"
       },
       {
        "t": "fisk",
-       "n": "Ugnsbakad laxfilé med sandefjordsås, citron och dillslungad potatis"
+       "n": "Ugnsbakad laxfilé med sandefjordsås, citron och dillslungad potatis",
+       "en": "Oven-baked salmon fillet with Sandefjord sauce (creamy Norwegian-style butter sauce), lemon and dill-tossed potatoes"
       },
       {
        "t": "veg",
-       "n": "Hemlagad cannelloni med ricotta och spenat, tomatsås och grana padano"
+       "n": "Hemlagad cannelloni med ricotta och spenat, tomatsås och grana padano",
+       "en": "Homemade cannelloni with ricotta and spinach, tomato sauce and grana padano"
       }
      ],
      "extra": "Dagens extra: IDAG BJUDS DET PÅ BREDBARS HEMLAGADE MJUKA KAKOR. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145 kr.",
