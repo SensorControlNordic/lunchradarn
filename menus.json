@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:06:29+01:00",
+ "updated": "2026-12-02T01:20:43+01:00",
  "week": 49,
  "restaurants": {
   "bredbar": {
@@ -62,6 +62,32 @@
        "t": "veg",
        "n": "* Halloumi raggmunk serveras med lingonkeso och mixsallad",
        "en": "* Halloumi raggmunk (Swedish potato pancake) served with lingonberry cottage cheese and mixed salad"
+      }
+     ],
+     "extra": "Dagens extra: IDAG BJUDS DET PÅ BREDBARS HEMLAGADE MJUKA KAKOR. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145 kr.",
+     "extra_en": "Today's extra: TODAY BREDBAR TREATS YOU TO THEIR HOMEMADE SOFT COOKIES. Tip: Health plate with chicken/falafel, hummus, mint yoghurt, egg, pomegranate etc., 145 SEK."
+    },
+    "2026-12-02": {
+     "dishes": [
+      {
+       "t": "kott",
+       "n": "Krispig pankopanerad kycklingschnitzel med rödvinssås, coleslaw och stekt potatis"
+      },
+      {
+       "t": "kott",
+       "n": "Bredbars högrevsburgare med passande tillbehör och klyftpotatis"
+      },
+      {
+       "t": "kott",
+       "n": "Hemlagad lasagne al forno med tomatsås och grana padano"
+      },
+      {
+       "t": "fisk",
+       "n": "Ugnsbakad laxfilé med sandefjordsås, citron och dillslungad potatis"
+      },
+      {
+       "t": "veg",
+       "n": "Hemlagad cannelloni med ricotta och spenat, tomatsås och grana padano"
       }
      ],
      "extra": "Dagens extra: IDAG BJUDS DET PÅ BREDBARS HEMLAGADE MJUKA KAKOR. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145 kr.",
