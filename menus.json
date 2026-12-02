@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:43:45+01:00",
+ "updated": "2026-12-02T10:43:50+01:00",
  "week": 49,
  "restaurants": {
   "bredbar": {
@@ -93,6 +93,11 @@
        "t": "veg",
        "n": "Hemlagad cannelloni med ricotta och spenat, tomatsås och grana padano",
        "en": "Homemade cannelloni with ricotta and spinach, tomato sauce and grana padano"
+      },
+      {
+       "t": "kott",
+       "n": "Halloumi burgare med klyftpotatis och passande tillbehöt",
+       "en": "Halloumi burger with potato wedges and suitable sides"
       }
      ],
      "extra": "Dagens extra: IDAG BJUDS DET PÅ BREDBARS HEMLAGADE MJUKA KAKOR. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145 kr.",
@@ -449,7 +454,7 @@
   },
   "lillaangel": {
    "status": "fel",
-   "note": "fel vecka på sidan (v. None)",
+   "note": "(Caused by NewConnectionError(\"HTTPSConnection(host='www.lillaangel.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
    "days": {}
   }
  }
