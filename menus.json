@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:44:18+01:00",
+ "updated": "2026-12-03T09:43:49+01:00",
  "week": 49,
  "restaurants": {
   "bredbar": {
@@ -122,18 +122,18 @@
       },
       {
        "t": "fisk",
-       "n": "Stekt laxfilé med skagenröra och dillslungad potatis",
-       "en": "Fried salmon fillet with Skagen mix (shrimp and mayonnaise salad) and dill-tossed potatoes"
+       "n": "Stekt gösfilé med skagenröra och dillslungad potatis",
+       "en": "Pan-fried pike-perch fillet with skagenröra (Swedish prawn salad) and dill-tossed potatoes"
       },
       {
        "t": "soppa",
-       "n": "Ärtsoppa",
-       "en": "Ärtsoppa (Swedish yellow pea soup)"
+       "n": "Kantarellsoppa",
+       "en": "Chanterelle soup"
       },
       {
        "t": "veg",
-       "n": "Färsk fylld spenat och ricotta tortellini med rödpestosås, pinjenötter och grana padano",
-       "en": "Fresh stuffed spinach and ricotta tortellini with red pesto sauce, pine nuts and grana padano"
+       "n": "Färsk fylld spenat och ricotta cannelloni med tomatsås och grana padano",
+       "en": "Fresh cannelloni filled with spinach and ricotta, with tomato sauce and grana padano"
       }
      ],
      "extra": "Dagens extra: IDAG BJUDS DET PÅ BREDBARS HEMLAGADE PANNKAKSBUFFÉ och PASSANDE TILLBEHÖR. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145 kr.",

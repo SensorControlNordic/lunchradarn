@@ -23,7 +23,7 @@
  "Frikassé på lax och kolja med saffranssås, kokt potatis och kräftstjärtar": "Fricassée of salmon and haddock with saffron sauce, boiled potatoes and crayfish tails",
  "Friterad kyckling med koreansk coleslaw": "Fried chicken with Korean coleslaw",
  "Fritters med blomkål, quinoa, lagrad ost och smörbönor serveras med tomatsås": "Fritters with cauliflower, quinoa, aged cheese and butter beans, served with tomato sauce",
- "Färsk fylld spenat och ricotta tortellini med rödpestosås, pinjenötter och grana padano": "Fresh stuffed spinach and ricotta tortellini with red pesto sauce, pine nuts and grana padano",
+ "Färsk fylld spenat och ricotta cannelloni med tomatsås och grana padano": "Fresh cannelloni filled with spinach and ricotta, with tomato sauce and grana padano",
  "Grekiska Oxfärs biffar `Bifteki` med tzatziki, rödvinsås och Rösti potatis": "Greek beef mince patties `Bifteki` with tzatziki, red wine sauce and rösti potatoes",
  "Grönsaksgryta med ris, mozzarella och frön": "Vegetable stew with rice, mozzarella and seeds",
  "Halloumi burgare med klyftpotatis och passande tillbehöt": "Halloumi burger with potato wedges and suitable sides",
@@ -35,6 +35,7 @@
  "Hemlagad lasagne al forno med tomatsås och grana padano": "Homemade lasagne al forno with tomato sauce and grana padano",
  "Jordärtskockssoppa med bacon, gräslök, pannkakor, sylt, vaniljvisp": "Jerusalem artichoke soup with bacon, chives, pancakes, jam, vanilla whipped cream",
  "Kalvfärsmedaljonger med lingongräddsås, pressgurka och mos": "Veal mince medallions with lingonberry cream sauce, pressgurka (Swedish pickled cucumber salad) and mashed potatoes",
+ "Kantarellsoppa": "Chanterelle soup",
  "Klassisk lasagne al Forno med kålsallad och parmesan": "Classic lasagne al forno with cabbage salad and parmesan",
  "Krispig pankopanerad kycklingschnitzel med rödvinssås, coleslaw och stekt potatis": "Crispy panko-breaded chicken schnitzel with red wine sauce, coleslaw and fried potatoes",
  "Lasagne med spenat och fetaost samt tomatsås": "Lasagne with spinach and feta, tomato sauce",
@@ -63,7 +64,7 @@
  "Stekt fetaost med ljummen potatissallad och tomatvinigrette": "Fried feta with lukewarm potato salad and tomato vinaigrette",
  "Stekt fläskfilé med pepparsås, rotsaksgratäng och grönt": "Fried pork tenderloin with pepper sauce, root vegetable gratin and greens",
  "Stekt fläsknoisette med svampsås, pressgurka, gelè och rostade rotfrukter": "Fried pork noisette with mushroom sauce, pressed cucumber salad, jelly and roasted root vegetables",
- "Stekt laxfilé med skagenröra och dillslungad potatis": "Fried salmon fillet with Skagen mix (shrimp and mayonnaise salad) and dill-tossed potatoes",
+ "Stekt gösfilé med skagenröra och dillslungad potatis": "Pan-fried pike-perch fillet with skagenröra (Swedish prawn salad) and dill-tossed potatoes",
  "Stekt panerad flundra med skagernröra, citron och kokt potatis": "Fried breaded flounder with Skagen (creamy shrimp mix), lemon and boiled potatoes",
  "Stekt panerad spättafilé med västkuströra och dillslungad potatis": "Fried breaded plaice fillet with västkuströra (West Coast shrimp and mayonnaise salad) and dill-tossed potatoes",
  "Tkc´s köttbullar med gräddsås, lingon, gurka": "TKC's meatballs (Swedish meatballs) with cream sauce, lingonberries, cucumber",
@@ -76,6 +77,5 @@
  "Vi bjuder på gottis till kaffet": "We treat you to sweets with your coffee",
  "Vi bjuder på pannkakor med tillbehör": "We treat you to pancakes with toppings",
  "Viltskav med svamp, rårörda lingon och potatispurè": "Viltskav (Swedish game stew, thinly sliced) with mushrooms, uncooked lingonberry preserve and mashed potatoes",
- "Wallenbergare med skirat smör, lingon, mos och gröna ärtor": "Wallenbergare (veal patty) with melted butter, lingonberries, mashed potatoes and green peas",
- "Ärtsoppa": "Ärtsoppa (Swedish yellow pea soup)"
+ "Wallenbergare med skirat smör, lingon, mos och gröna ärtor": "Wallenbergare (veal patty) with melted butter, lingonberries, mashed potatoes and green peas"
 }
