@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:05:58+01:00",
+ "updated": "2026-12-04T11:11:25+01:00",
  "week": 49,
  "restaurants": {
   "bredbar": {
@@ -541,6 +541,16 @@
      "dishes": [
       {
        "t": "veg",
+       "n": "Vegan med spara",
+       "en": "Vegan with spara"
+      },
+      {
+       "t": "kott",
+       "n": "Fredag 4:e med lunch",
+       "en": "Friday the 4th with lunch"
+      },
+      {
+       "t": "veg",
        "n": "Växtbaserad fylld tomat/rödkål med tomatsås",
        "en": "Plant-based stuffed tomato/red cabbage with tomato sauce"
       },
@@ -562,7 +572,7 @@
   },
   "lillaangel": {
    "status": "fel",
-   "note": "fel vecka på sidan (v. None)",
+   "note": "(Caused by NewConnectionError(\"HTTPSConnection(host='www.lillaangel.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
    "days": {}
   }
  }
