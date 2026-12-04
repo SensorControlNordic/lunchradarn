@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:15:54+01:00",
+ "updated": "2026-12-04T11:19:59+01:00",
  "week": 49,
  "restaurants": {
   "bredbar": {
@@ -539,16 +539,6 @@
     },
     "2026-12-04": {
      "dishes": [
-      {
-       "t": "veg",
-       "n": "Vegan med spara",
-       "en": "Vegan with spara"
-      },
-      {
-       "t": "kott",
-       "n": "Fredag 4:e med lunch",
-       "en": "Friday the 4th with lunch"
-      },
       {
        "t": "veg",
        "n": "Växtbaserad fylld tomat/rödkål med tomatsås",
