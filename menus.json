@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:43:44+01:00",
+ "updated": "2026-12-04T08:43:47+01:00",
  "week": 49,
  "restaurants": {
   "bredbar": {
@@ -148,13 +148,18 @@
       },
       {
        "t": "fisk",
-       "n": "Saffransdoftande fisk och skaldjursgryta med kokt potatis, aioli och krutonger",
-       "en": "Saffron-scented fish and seafood stew with boiled potatoes, aioli and croutons"
+       "n": "Stekt laxfilé med avokadokräm och dillslungad potatis",
+       "en": "Pan-fried salmon fillet with avocado cream and dill-tossed potatoes"
       },
       {
        "t": "kott",
-       "n": "Kyckling på spett med tzatziki, rödvinsås och stekt potatis.",
-       "en": "Chicken skewer with tzatziki, red wine sauce and fried potatoes."
+       "n": "Brässerad kycklingfilé \"italian style\" med rödpestosås, pinjenötter, grana padano och ris",
+       "en": "Braised chicken breast fillet \"Italian style\" with red pesto sauce, pine nuts, grana padano and rice"
+      },
+      {
+       "t": "kott",
+       "n": "Tagliatelle med högrevsragu, grana padano och ruccola",
+       "en": "Tagliatelle with beef chuck ragù, grana padano and rocket"
       },
       {
        "t": "veg",
