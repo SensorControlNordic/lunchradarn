@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:16:41+01:00",
+ "updated": "2026-12-04T06:59:35+01:00",
  "week": 49,
  "restaurants": {
   "bredbar": {
@@ -138,6 +138,32 @@
      ],
      "extra": "Dagens extra: IDAG BJUDS DET PÅ BREDBARS HEMLAGADE PANNKAKSBUFFÉ och PASSANDE TILLBEHÖR. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145 kr.",
      "extra_en": "Today's extra: TODAY BREDBAR SERVES ITS HOMEMADE PANCAKE BUFFET with suitable accompaniments. Tip: Health plate with chicken/falafel, hummus, mint yoghurt, egg, pomegranate etc., 145 SEK."
+    },
+    "2026-12-04": {
+     "dishes": [
+      {
+       "t": "kott",
+       "n": "Bredbars schnitzel serveras med lökanjovis mix, bea, rödvinssås och stekt potatis",
+       "en": "Bredbar's schnitzel served with onion-anchovy mix, bearnaise, red wine sauce and fried potatoes"
+      },
+      {
+       "t": "fisk",
+       "n": "Saffransdoftande fisk och skaldjursgryta med kokt potatis, aioli och krutonger",
+       "en": "Saffron-scented fish and seafood stew with boiled potatoes, aioli and croutons"
+      },
+      {
+       "t": "kott",
+       "n": "Kyckling på spett med tzatziki, rödvinsås och stekt potatis.",
+       "en": "Chicken skewer with tzatziki, red wine sauce and fried potatoes."
+      },
+      {
+       "t": "veg",
+       "n": "Stekt halloumi på spett med tzatziki, mixsallad och stekt potatis",
+       "en": "Fried halloumi skewer with tzatziki, mixed salad and fried potatoes"
+      }
+     ],
+     "extra": "Dagens extra: Bredbars hemlagade äppelpaj och vaniljsås. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145 kr.",
+     "extra_en": "Today's extra: Bredbar's homemade apple pie with vanilla sauce. Tip: Health plate with chicken/falafel, hummus, mint yoghurt, egg, pomegranate etc., 145 SEK."
     }
    }
   },
@@ -505,6 +531,22 @@
      ],
      "extra": "Dagens tips: pocherad kummel",
      "extra_en": "Today's tip: poached hake"
+    },
+    "2026-12-04": {
+     "dishes": [
+      {
+       "t": "fisk",
+       "n": "Ugnsbakad lax med hollandaisesås",
+       "en": "Oven-baked salmon with hollandaise sauce"
+      },
+      {
+       "t": "kott",
+       "n": "Stekt kyckling med rödvinssås, svamp, rökt sidfläsk",
+       "en": "Fried chicken with red wine sauce, mushrooms and smoked pork belly"
+      }
+     ],
+     "extra": "Dagens tips: ugnsbakad lax",
+     "extra_en": "Today's tip: oven-baked salmon"
     }
    }
   },
