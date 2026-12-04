@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:11:25+01:00",
+ "updated": "2026-12-04T11:15:54+01:00",
  "week": 49,
  "restaurants": {
   "bredbar": {
@@ -571,9 +571,88 @@
    }
   },
   "lillaangel": {
-   "status": "fel",
-   "note": "(Caused by NewConnectionError(\"HTTPSConnection(host='www.lillaangel.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-   "days": {}
+   "status": "ok",
+   "days": {
+    "2026-12-01": {
+     "dishes": [
+      {
+       "t": "kott",
+       "n": "Kycklingcurry med ris och grönsaker",
+       "en": "Chicken curry with rice and vegetables"
+      },
+      {
+       "t": "fisk",
+       "n": "Panerad spättafilé med potatismos, gröna ärtor och haricots verts",
+       "en": "Breaded plaice fillet with mashed potatoes, green peas and haricots verts"
+      },
+      {
+       "t": "veg",
+       "n": "Vegetarisk filé med stekta grönsaker, pommes frites och champinjonsås",
+       "en": "Vegetarian fillet with fried vegetables, french fries and mushroom sauce"
+      }
+     ],
+     "extra": "Pasta varje dag: krämig pasta med strimlad oxfilé, champinjoner och parmesan; kycklingpasta med krämig saffranssås; vegetarisk pasta med grönsaker; krämig svamppasta med parmesan och pesto",
+     "extra_en": "Pasta every day: creamy pasta with shredded beef tenderloin, mushrooms and parmesan; chicken pasta with creamy saffron sauce; vegetarian pasta with vegetables; creamy mushroom pasta with parmesan and pesto"
+    },
+    "2026-12-02": {
+     "dishes": [
+      {
+       "t": "kott",
+       "n": "Wallenbergare med potatismos, rårörda lingon och brynt smör",
+       "en": "Wallenbergare (veal patty) with mashed potatoes, lingonberry preserve and browned butter"
+      },
+      {
+       "t": "fisk",
+       "n": "Hemlagad fiskgryta med saffran med gräddfil och krutonger",
+       "en": "Homemade saffron fish stew with crème fraîche and croutons"
+      },
+      {
+       "t": "veg",
+       "n": "Vegetarisk filé med stekta grönsaker, pommes frites och champinjonsås",
+       "en": "Vegetarian fillet with fried vegetables, french fries and mushroom sauce"
+      }
+     ],
+     "extra": "Pasta varje dag: krämig pasta med strimlad oxfilé, champinjoner och parmesan; kycklingpasta med krämig saffranssås; vegetarisk pasta med grönsaker; krämig svamppasta med parmesan och pesto",
+     "extra_en": "Pasta every day: creamy pasta with shredded beef tenderloin, mushrooms and parmesan; chicken pasta with creamy saffron sauce; vegetarian pasta with vegetables; creamy mushroom pasta with parmesan and pesto"
+    },
+    "2026-12-03": {
+     "dishes": [
+      {
+       "t": "kott",
+       "n": "Klassisk schnitzel med stekt potatis, gröna ärtor, rödvinssås, bearnaisesås och citron",
+       "en": "Classic schnitzel with fried potatoes, green peas, red wine sauce, béarnaise sauce and lemon"
+      },
+      {
+       "t": "veg",
+       "n": "Vegetarisk filé med stekta grönsaker, pommes frites och champinjonsås",
+       "en": "Vegetarian fillet with fried vegetables, french fries and mushroom sauce"
+      }
+     ],
+     "extra": "Pasta varje dag: krämig pasta med strimlad oxfilé, champinjoner och parmesan; kycklingpasta med krämig saffranssås; vegetarisk pasta med grönsaker; krämig svamppasta med parmesan och pesto",
+     "extra_en": "Pasta every day: creamy pasta with shredded beef tenderloin, mushrooms and parmesan; chicken pasta with creamy saffron sauce; vegetarian pasta with vegetables; creamy mushroom pasta with parmesan and pesto"
+    },
+    "2026-12-04": {
+     "dishes": [
+      {
+       "t": "kott",
+       "n": "Grillad flankstek med pommes frites, rödvinssås och bearnaisesås",
+       "en": "Grilled flank steak with french fries, red wine sauce and béarnaise sauce"
+      },
+      {
+       "t": "fisk",
+       "n": "Stekt lax med sandefjordsås, kokt potatis och säsongens grönsaker",
+       "en": "Pan-fried salmon with Sandefjord sauce (creamy Norwegian-style sauce), boiled potatoes and seasonal vegetables"
+      },
+      {
+       "t": "veg",
+       "n": "Vegetarisk filé med stekta grönsaker, pommes frites och champinjonsås",
+       "en": "Vegetarian fillet with fried vegetables, french fries and mushroom sauce"
+      }
+     ],
+     "extra": "Pasta varje dag: krämig pasta med strimlad oxfilé, champinjoner och parmesan; kycklingpasta med krämig saffranssås; vegetarisk pasta med grönsaker; krämig svamppasta med parmesan och pesto",
+     "extra_en": "Pasta every day: creamy pasta with shredded beef tenderloin, mushrooms and parmesan; chicken pasta with creamy saffron sauce; vegetarian pasta with vegetables; creamy mushroom pasta with parmesan and pesto"
+    }
+   }
   }
  }
 }
