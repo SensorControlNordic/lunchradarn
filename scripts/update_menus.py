@@ -220,9 +220,10 @@ def parse_bredbar(text, today):
 
 def parse_kanpla(text, today):
     L = [l for l in lines_of(text) if l]
-    want = f"{DAYS[today.weekday()]} {today.day}:e"
+    # Kanpla skriver svenska ordningstal: "tisdag 1:a", "onsdag 2:a", "fredag 6:e"
+    want = re.compile(rf"{DAYS[today.weekday()]}\s+{today.day}(?::[ae])?\.?", re.I)
     try:
-        i = next(k for k, l in enumerate(L) if l.lower() == want)
+        i = next(k for k, l in enumerate(L) if want.fullmatch(l.strip()))
     except StopIteration:
         raise ValueError("Dagens meny syns inte än")
     cats = {"trädgården": "veg", "gården": "kott", "dagens tips!": None, "havet": "fisk"}
@@ -256,7 +257,7 @@ def parse_lillaangel(text, today):
     L = [l for l in lines_of(text) if l and not re.fullmatch(r"\d", l)]
     wk = None
     for l in L:
-        m = re.search(r"lunchmeny\s*-\s*vecka\s+(\d+)", l, re.I)
+        m = re.search(r"lunchmeny\W*vecka\s+(\d+)", l, re.I)  # "-", "–" eller "—"
         if m:
             wk = int(m.group(1)); break
     if wk != today.isocalendar()[1]:
@@ -267,7 +268,7 @@ def parse_lillaangel(text, today):
         d = re.sub(r"^serveras\s+", "", desc, flags=re.I).rstrip(".")
         return tidy(name + (" " + d if d.lower().startswith("med ") else (" med " + d if d else "")))
 
-    days, veg, cur, sect, i = {}, [], None, None, 0
+    days, veg, pasta, cur, sect, i = {}, [], [], None, None, 0
     while i < len(L):
         l = L[i]; low = l.lower()
         if low.startswith("alltid på lilla"):
@@ -276,6 +277,12 @@ def parse_lillaangel(text, today):
             cur = dates[low].isoformat(); days[cur] = {"dishes": []}; sect = "day"; i += 1; continue
         if low.startswith("veckans vegetariska"):
             sect = "veg"; i += 1; continue
+        if low == "pasta":
+            sect = "pasta"; i += 1; continue
+        if sect == "pasta":
+            if not re.search(r"\d+\s*kr", l):
+                pasta.append(l[:1].lower() + l[1:])
+            i += 1; continue
         if sect and i + 1 < len(L) and L[i + 1].lower().startswith("serveras"):
             txt = dish(l, L[i + 1])
             if sect == "veg":
@@ -286,6 +293,8 @@ def parse_lillaangel(text, today):
         i += 1
     for d in days.values():
         d["dishes"] += veg
+        if pasta:
+            d["extra"] = "Pasta varje dag: " + "; ".join(pasta)
     days = {k: v for k, v in days.items() if v["dishes"]}
     if not days:
         raise ValueError("hittade inga rätter")
