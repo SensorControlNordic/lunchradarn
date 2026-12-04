@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:43:47+01:00",
+ "updated": "2026-12-04T09:43:59+01:00",
  "week": 49,
  "restaurants": {
   "bredbar": {
@@ -493,7 +493,8 @@
    }
   },
   "kitchenclub": {
-   "status": "ok",
+   "status": "fel",
+   "note": "Dagens meny syns inte än",
    "days": {
     "2026-11-30": {
      "dishes": [
