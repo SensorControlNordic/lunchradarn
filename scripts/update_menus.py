@@ -221,7 +221,7 @@ def parse_bredbar(text, today):
 def parse_kanpla(text, today):
     L = [l for l in lines_of(text) if l]
     # Kanpla skriver svenska ordningstal: "tisdag 1:a", "onsdag 2:a", "fredag 6:e"
-    want = re.compile(rf"{DAYS[today.weekday()]}\s+{today.day}(?::[ae])?\.?", re.I)
+    want = re.compile(rf"{DAYS[today.weekday()]}\s+{today.day}:[ae]", re.I)  # kräv :a/:e, annars träffas dagväljaren "Fredag 4"
     try:
         i = next(k for k, l in enumerate(L) if want.fullmatch(l.strip()))
     except StopIteration:
