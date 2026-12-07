@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:32:05+01:00",
+ "updated": "2026-12-07T20:04:36+01:00",
  "week": 50,
  "restaurants": {
   "bredbar": {
@@ -395,9 +395,93 @@
    }
   },
   "lillaangel": {
-   "status": "fel",
-   "note": "fel vecka på sidan (v. 49)",
-   "days": {}
+   "status": "ok",
+   "days": {
+    "2026-12-08": {
+     "dishes": [
+      {
+       "t": "kott",
+       "n": "Stekt fläskfilé med kokt potatis, sparris och gröna ärtor",
+       "en": "Fried pork tenderloin with boiled potatoes, asparagus and green peas"
+      },
+      {
+       "t": "fisk",
+       "n": "Ugnsbakad lax med saffranssås, potatismos och stekta grönsaker",
+       "en": "Oven-baked salmon with saffron sauce, mashed potatoes and fried vegetables"
+      },
+      {
+       "t": "veg",
+       "n": "Vegetarisk hamburgare med pommes frites och bearnaisesås",
+       "en": "Vegetarian hamburger with french fries and bearnaise sauce"
+      }
+     ],
+     "extra": "Pasta varje dag: kycklingpasta; biffpasta; oxfilépasta",
+     "extra_en": "Pasta every day: chicken pasta; beef pasta; beef tenderloin pasta"
+    },
+    "2026-12-09": {
+     "dishes": [
+      {
+       "t": "kott",
+       "n": "Pannbiff med champinjonsås, potatismos, rårörda lingon och pressgurka",
+       "en": "Pannbiff (Swedish pan-fried beef patty) with mushroom sauce, mashed potatoes, raw-stirred lingonberries and pressgurka (pickled cucumber salad)"
+      },
+      {
+       "t": "fisk",
+       "n": "Friterad torsk med citronsås och kokt potatis",
+       "en": "Deep-fried cod with lemon sauce and boiled potatoes"
+      },
+      {
+       "t": "veg",
+       "n": "Vegetarisk hamburgare med pommes frites och bearnaisesås",
+       "en": "Vegetarian hamburger with french fries and bearnaise sauce"
+      }
+     ],
+     "extra": "Pasta varje dag: kycklingpasta; biffpasta; oxfilépasta",
+     "extra_en": "Pasta every day: chicken pasta; beef pasta; beef tenderloin pasta"
+    },
+    "2026-12-10": {
+     "dishes": [
+      {
+       "t": "kott",
+       "n": "Fläskschnitzel med potatismos, rödvinssås, gröna ärtor och citron",
+       "en": "Pork schnitzel with mashed potatoes, red wine sauce, green peas and lemon"
+      },
+      {
+       "t": "fisk",
+       "n": "Stekt torsk med potatismos, kaprissås och broccoli",
+       "en": "Fried cod with mashed potatoes, caper sauce and broccoli"
+      },
+      {
+       "t": "veg",
+       "n": "Vegetarisk hamburgare med pommes frites och bearnaisesås",
+       "en": "Vegetarian hamburger with french fries and bearnaise sauce"
+      }
+     ],
+     "extra": "Pasta varje dag: kycklingpasta; biffpasta; oxfilépasta",
+     "extra_en": "Pasta every day: chicken pasta; beef pasta; beef tenderloin pasta"
+    },
+    "2026-12-11": {
+     "dishes": [
+      {
+       "t": "kott",
+       "n": "Entrecôte med pommes frites, rödvinssås och bearnaisesås",
+       "en": "Entrecôte with french fries, red wine sauce and bearnaise sauce"
+      },
+      {
+       "t": "fisk",
+       "n": "Stekt lax med potatismos och dill- och citronsås",
+       "en": "Fried salmon with mashed potatoes and dill and lemon sauce"
+      },
+      {
+       "t": "veg",
+       "n": "Vegetarisk hamburgare med pommes frites och bearnaisesås",
+       "en": "Vegetarian hamburger with french fries and bearnaise sauce"
+      }
+     ],
+     "extra": "Pasta varje dag: kycklingpasta; biffpasta; oxfilépasta",
+     "extra_en": "Pasta every day: chicken pasta; beef pasta; beef tenderloin pasta"
+    }
+   }
   }
  }
 }
