@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:33:50+01:00",
+ "updated": "2026-12-08T06:43:47+01:00",
  "week": 50,
  "restaurants": {
   "bredbar": {
@@ -400,8 +400,7 @@
    }
   },
   "kitchenclub": {
-   "status": "fel",
-   "note": "Dagens meny syns inte än",
+   "status": "ok",
    "days": {
     "2026-12-07": {
      "dishes": [
@@ -423,6 +422,27 @@
      ],
      "extra": "Dagens tips: pocherad kummel",
      "extra_en": "Today's tip: poached hake"
+    },
+    "2026-12-08": {
+     "dishes": [
+      {
+       "t": "veg",
+       "n": "Kikärtscurry med tofu, kokosmjölk",
+       "en": "Chickpea curry with tofu and coconut milk"
+      },
+      {
+       "t": "fisk",
+       "n": "Linguinepasta med vannameiräkor, tomat, basilika",
+       "en": "Linguine pasta with vannamei shrimp, tomato and basil"
+      },
+      {
+       "t": "kott",
+       "n": "Grillad kyckling med korean black peppersauce",
+       "en": "Grilled chicken with Korean black pepper sauce"
+      }
+     ],
+     "extra": "Dagens tips: linguinepasta",
+     "extra_en": "Today's tip: linguine pasta"
     }
    }
   },
