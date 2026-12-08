@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T09:43:45+01:00",
+ "updated": "2026-12-08T10:43:44+01:00",
  "week": 50,
  "restaurants": {
   "bredbar": {
@@ -348,8 +348,8 @@
       },
       {
        "t": "kott",
-       "n": "Ungersk nötgulasch med gräddfil, saltgurka, persiljekrossad tomat",
-       "en": "Hungarian beef goulash with sour cream, pickled cucumber and parsley-crushed tomato"
+       "n": "Ungersk nötgulasch med gräddfil, saltgurka, persiljekrossad potatis",
+       "en": "Hungarian beef goulash with sour cream, pickled cucumber and parsley-crushed potatoes"
       }
      ],
      "extra": "Flera sallader varje dag",
