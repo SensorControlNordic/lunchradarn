@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:05:55+01:00",
+ "updated": "2026-12-09T20:26:16+01:00",
  "week": 50,
  "restaurants": {
   "bredbar": {
@@ -270,8 +270,8 @@
      "dishes": [
       {
        "t": "kott",
-       "n": "Burrito med quornfärs och bönor med avokadokräm, picklad lök och nachos",
-       "en": "Burrito with Quorn mince and beans, avocado cream, pickled onion and nachos"
+       "n": "Yakiniku med basmatiris, purjolök och sesamkräm",
+       "en": "Yakiniku with basmati rice, leek and sesame cream"
       },
       {
        "t": "fisk",
@@ -296,8 +296,8 @@
      "dishes": [
       {
        "t": "kott",
-       "n": "Burrito med quornfärs och bönor med avokadokräm, picklad lök och nachos",
-       "en": "Burrito with Quorn mince and beans, avocado cream, pickled onion and nachos"
+       "n": "Nattbakad kalvtritip med chilibearnaise, rödvinssås och rostad potatis",
+       "en": "Overnight-baked veal tri-tip with chili bearnaise, red wine sauce and roasted potatoes"
       },
       {
        "t": "fisk",
