@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:47:18+01:00",
+ "updated": "2026-12-10T00:55:12+01:00",
  "week": 50,
  "restaurants": {
   "bredbar": {
@@ -97,6 +97,42 @@
      ],
      "extra": "Dagens extra: IDAG BJUDS DET PÅ BREDBARS HEMLAGADE MJUKA KAKOR. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145 kr.",
      "extra_en": "Extra of the day: TODAY, BREDBAR'S HOMEMADE SOFT COOKIES ARE ON THE HOUSE. Tip: Health plate with chicken/falafel, hummus, mint yoghurt, egg, pomegranate etc., 145 SEK."
+    },
+    "2026-12-10": {
+     "dishes": [
+      {
+       "t": "kott",
+       "n": "Oxfärsbiffar med kantarellsås, lingon, pressgurka och mos",
+       "en": "Ground beef patties with chanterelle sauce, lingonberries, pressgurka (Swedish pickled cucumber salad) and mashed potatoes"
+      },
+      {
+       "t": "kott",
+       "n": "Fläsknoisetter \"black och white\" med bea, rödvinsås, grön sparris och stekt potatis",
+       "en": "Pork noisettes \"black and white\" with béarnaise, red wine sauce, green asparagus and fried potatoes"
+      },
+      {
+       "t": "kott",
+       "n": "Fransk oxgryta \"Bouef bourguignon\" med basmatiris",
+       "en": "French beef stew \"Boeuf bourguignon\" with basmati rice"
+      },
+      {
+       "t": "fisk",
+       "n": "Stekt panerad spättafilé med skagenröra och dillslungad potatis",
+       "en": "Fried breaded dab fillet with skagenröra (Swedish shrimp salad) and dill-tossed potatoes"
+      },
+      {
+       "t": "soppa",
+       "n": "Ärtsoppa",
+       "en": "Ärtsoppa (Swedish yellow pea soup)"
+      },
+      {
+       "t": "veg",
+       "n": "Färsk fylld spenat och ricotta cannelloni med tomatsås och grana padano",
+       "en": "Fresh stuffed spinach and ricotta cannelloni with tomato sauce and Grana Padano"
+      }
+     ],
+     "extra": "Dagens extra: IDAG BJUDS DET PÅ BREDBARS HEMLAGADE PANNKAKSBUFFÉ och PASSANDE TILLBEHÖR. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145 kr.",
+     "extra_en": "Extra of the day: TODAY BREDBAR'S HOMEMADE PANCAKE BUFFET (pannkakor) with ACCOMPANIMENTS is on offer. Tip: Health plate with chicken/falafel, hummus, mint yoghurt, egg, pomegranate etc., 145 SEK."
     }
    }
   },
@@ -431,7 +467,8 @@
    }
   },
   "kitchenclub": {
-   "status": "ok",
+   "status": "fel",
+   "note": "Dagens meny syns inte än",
    "days": {
     "2026-12-07": {
      "dishes": [
