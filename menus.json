@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:43:47+01:00",
+ "updated": "2026-12-10T10:43:54+01:00",
  "week": 50,
  "restaurants": {
   "bredbar": {
@@ -548,6 +548,11 @@
        "t": "kott",
        "n": "Apelsin och ingefärsstekt fläsksida med asiatisk grönkålssallad",
        "en": "Orange and ginger-fried pork belly with Asian kale salad"
+      },
+      {
+       "t": "kott",
+       "n": "Fried rice med soja strips",
+       "en": "Fried rice with soy strips"
       }
      ],
      "extra": "Dagens tips: sotad lax",
