@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:55:12+01:00",
+ "updated": "2026-12-10T01:35:28+01:00",
  "week": 50,
  "restaurants": {
   "bredbar": {
@@ -467,8 +467,7 @@
    }
   },
   "kitchenclub": {
-   "status": "fel",
-   "note": "Dagens meny syns inte än",
+   "status": "ok",
    "days": {
     "2026-12-07": {
      "dishes": [
@@ -532,6 +531,27 @@
      ],
      "extra": "Dagens tips: krämig fiskgryta",
      "extra_en": "Today's tip: creamy fish stew"
+    },
+    "2026-12-10": {
+     "dishes": [
+      {
+       "t": "veg",
+       "n": "Skaldjurssoppa med räkor, pannkakor, sylt, vaniljvisp",
+       "en": "Seafood soup with shrimp, pancakes, jam, vanilla whipped cream"
+      },
+      {
+       "t": "fisk",
+       "n": "Sotad lax med wasabimajonnäs, chiligurka",
+       "en": "Smoked salmon with wasabi mayonnaise, chili pickle"
+      },
+      {
+       "t": "kott",
+       "n": "Apelsin och ingefärsstekt fläsksida med asiatisk grönkålssallad",
+       "en": "Orange and ginger-fried pork belly with Asian kale salad"
+      }
+     ],
+     "extra": "Dagens tips: sotad lax",
+     "extra_en": "Today's tip: smoked salmon"
     }
    }
   },
