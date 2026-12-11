@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:00:52+01:00",
+ "updated": "2026-12-11T06:43:42+01:00",
  "week": 50,
  "restaurants": {
   "bredbar": {
@@ -592,13 +592,23 @@
     "2026-12-11": {
      "dishes": [
       {
+       "t": "veg",
+       "n": "Tofu och kikärtsgryta med kokosgrädde",
+       "en": "Tofu and chickpea stew with coconut cream"
+      },
+      {
+       "t": "fisk",
+       "n": "Stekta vannameiräkor med pasta i krämig skaldjurssås",
+       "en": "Pan-fried vannamei shrimp with pasta in a creamy shellfish sauce"
+      },
+      {
        "t": "kott",
-       "n": "Kockens val",
-       "en": "Chef's choice"
+       "n": "Strimlad kyckling med mexican style, nachos, avocadokräm",
+       "en": "Shredded Mexican-style chicken, nachos, avocado cream"
       }
      ],
-     "extra": "Dagens tips: kockens val",
-     "extra_en": "Today's tip: chef's choice"
+     "extra": "Dagens tips: stekta vannameiräkor",
+     "extra_en": "Today's tip: pan-fried vannamei shrimp"
     }
    }
   },
