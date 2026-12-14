@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-11T23:24:36+01:00",
- "week": 50,
+ "updated": "2026-12-14T06:44:10+01:00",
+ "week": 51,
  "restaurants": {
   "bredbar": {
    "status": "ok",
    "days": {
-    "2026-12-07": {
+    "2026-12-14": {
      "dishes": [
       {
        "t": "kott",
-       "n": "Pljescavika med ajvar, gräddfil, rödlök, rödvinsås och rösti potatis",
-       "en": "Pljeskavica (Balkan grilled patty) with ajvar, sour cream, red onion, red wine sauce and rösti potatoes"
+       "n": "Wallenbergare med skirat smör, gröna ärtor och mos",
+       "en": "Wallenbergare (veal patty) with melted butter, green peas and mashed potatoes"
       },
       {
-       "t": "fisk",
-       "n": "Fish och chips med tartarsås och citron",
-       "en": "Fish and chips with tartar sauce and lemon"
+       "t": "kott",
+       "n": "Fläsknoisetter \"black och white\" m bea, rödvinsås och skirat smör",
+       "en": "Pork noisettes \"black and white\" with béarnaise, red wine sauce and melted butter"
       },
       {
        "t": "kott",
@@ -23,246 +23,116 @@
        "en": "Beef stroganoff with sour cream, basmati rice and pickled cucumber"
       },
       {
-       "t": "kott",
-       "n": "Brässerad kycklingfilé \"greek style\" med tomatsås, oliver, fetaost, tzatziki och ris",
-       "en": "Braised chicken fillet \"Greek style\" with tomato sauce, olives, feta, tzatziki and rice"
+       "t": "fisk",
+       "n": "Stekt panerad spättafilé med remouladsås och dillslungad potatis",
+       "en": "Fried breaded dab fillet with remoulade sauce and dill-tossed potatoes"
       },
       {
        "t": "veg",
-       "n": "Halloumi stroganoff med basmatiris",
-       "en": "Halloumi stroganoff with basmati rice"
+       "n": "Tikka masala med basmatiris",
+       "en": "Tikka masala with basmati rice"
       }
      ],
      "extra": "Dagens extra: IDAG BJUDS DET PÅ BREDBARS HEMLAGADE MJUKA KAKOR. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145kr.",
      "extra_en": "Today's extra: TODAY WE'RE SERVING BREDBAR'S HOMEMADE SOFT COOKIES. Tip: Health plate with chicken/falafel, hummus, mint yoghurt, egg, pomegranate etc., 145 SEK."
-    },
-    "2026-12-08": {
-     "dishes": [
-      {
-       "t": "kott",
-       "n": "Raggmunk och fläsk serveras med lingon - alternativt löksås och kokt potatis",
-       "en": "Raggmunk (Swedish potato pancake) and pork served with lingonberries – or onion sauce and boiled potatoes"
-      },
-      {
-       "t": "kott",
-       "n": "Kalvfärsbiffar med gräddsås, lingon, pressgurka och mos",
-       "en": "Veal mince patties with cream sauce, lingonberries, pressgurka (pickled cucumber salad) and mashed potatoes"
-      },
-      {
-       "t": "kott",
-       "n": "Italiensk högrevsgryta \" spezzatino\" med basmatiris",
-       "en": "Italian braised beef \"spezzatino\" with basmati rice"
-      },
-      {
-       "t": "fisk",
-       "n": "Ugnsbakad laxfilé med avokadokräm och dillstuvad potatis",
-       "en": "Oven-baked salmon fillet with avocado cream and dill-creamed potatoes"
-      },
-      {
-       "t": "veg",
-       "n": "* Halloumi raggmunk serveras med lingonkeso och mixsallad",
-       "en": "* Halloumi raggmunk (Swedish potato pancake) served with lingonkeso (lingonberry cottage cheese) and mixed salad"
-      }
-     ],
-     "extra": "Dagens extra: IDAG BJUDS DET PÅ BREDBARS HEMLAGADE MJUKA KAKOR. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145 kr.",
-     "extra_en": "Extra of the day: TODAY, BREDBAR'S HOMEMADE SOFT COOKIES ARE ON THE HOUSE. Tip: Health plate with chicken/falafel, hummus, mint yoghurt, egg, pomegranate etc., 145 SEK."
-    },
-    "2026-12-09": {
-     "dishes": [
-      {
-       "t": "kott",
-       "n": "Schweizerschnitzel \"cordon bleu\" ost och skinka med rödvinssås, coleslaw och stekt potatis",
-       "en": "Swiss schnitzel \"cordon bleu\" with cheese and ham, red wine sauce, coleslaw and fried potatoes"
-      },
-      {
-       "t": "kott",
-       "n": "Brässerad kycklingfilé \"coq au vin\" med basmatiris",
-       "en": "Braised chicken fillet \"coq au vin\" with basmati rice"
-      },
-      {
-       "t": "kott",
-       "n": "Gratinerad falukorv med mozzarella och tomat, rödvinsås och mos",
-       "en": "Gratinated falukorv (Swedish sausage) with mozzarella and tomato, red wine sauce and mashed potatoes"
-      },
-      {
-       "t": "fisk",
-       "n": "Stekt gösfilé \"grenobloise\" med skirat smör, kapris, tärnade rödbetor och mos",
-       "en": "Fried pike-perch fillet \"grenobloise\" with melted butter, capers, diced beetroot and mashed potatoes"
-      },
-      {
-       "t": "veg",
-       "n": "Färsk fylld ricotta och spenat tortellini med tomatsås, pinjenötter och grana padano",
-       "en": "Fresh ricotta and spinach filled tortellini with tomato sauce, pine nuts and grana padano"
-      }
-     ],
-     "extra": "Dagens extra: IDAG BJUDS DET PÅ BREDBARS HEMLAGADE MJUKA KAKOR. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145 kr.",
-     "extra_en": "Extra of the day: TODAY, BREDBAR'S HOMEMADE SOFT COOKIES ARE ON THE HOUSE. Tip: Health plate with chicken/falafel, hummus, mint yoghurt, egg, pomegranate etc., 145 SEK."
-    },
-    "2026-12-10": {
-     "dishes": [
-      {
-       "t": "kott",
-       "n": "Oxfärsbiffar med kantarellsås, lingon, pressgurka och mos",
-       "en": "Ground beef patties with chanterelle sauce, lingonberries, pressgurka (Swedish pickled cucumber salad) and mashed potatoes"
-      },
-      {
-       "t": "kott",
-       "n": "Fläsknoisetter \"black och white\" med bea, rödvinsås, grön sparris och stekt potatis",
-       "en": "Pork noisettes \"black and white\" with béarnaise, red wine sauce, green asparagus and fried potatoes"
-      },
-      {
-       "t": "kott",
-       "n": "Fransk oxgryta \"Bouef bourguignon\" med basmatiris",
-       "en": "French beef stew \"Boeuf bourguignon\" with basmati rice"
-      },
-      {
-       "t": "fisk",
-       "n": "Stekt panerad spättafilé med skagenröra och dillslungad potatis",
-       "en": "Fried breaded dab fillet with skagenröra (Swedish shrimp salad) and dill-tossed potatoes"
-      },
-      {
-       "t": "soppa",
-       "n": "Ärtsoppa",
-       "en": "Ärtsoppa (Swedish yellow pea soup)"
-      },
-      {
-       "t": "veg",
-       "n": "Färsk fylld spenat och ricotta cannelloni med tomatsås och grana padano",
-       "en": "Fresh stuffed spinach and ricotta cannelloni with tomato sauce and Grana Padano"
-      }
-     ],
-     "extra": "Dagens extra: IDAG BJUDS DET PÅ BREDBARS HEMLAGADE PANNKAKSBUFFÉ och PASSANDE TILLBEHÖR. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145 kr.",
-     "extra_en": "Extra of the day: TODAY BREDBAR'S HOMEMADE PANCAKE BUFFET (pannkakor) with ACCOMPANIMENTS is on offer. Tip: Health plate with chicken/falafel, hummus, mint yoghurt, egg, pomegranate etc., 145 SEK."
-    },
-    "2026-12-11": {
-     "dishes": [
-      {
-       "t": "kott",
-       "n": "Bredbars schnitzel serveras med lökanjovis mix, bea, rödvinssås och stekt potatis",
-       "en": "Bredbar's schnitzel served with onion and anchovy mix, bearnaise, red wine sauce and fried potatoes"
-      },
-      {
-       "t": "fisk",
-       "n": "Lax wallenbergare med hummersås, marinerade räkor och gröna ärtor",
-       "en": "Salmon wallenbergare (Swedish-style patty) with lobster sauce, marinated shrimp and green peas"
-      },
-      {
-       "t": "kott",
-       "n": "Brässerad kycklingfilé med kantarellsås, frästa haricot verts och stekt potatis/ris",
-       "en": "Braised chicken fillet with chanterelle sauce, sautéed haricots verts and fried potatoes/rice"
-      },
-      {
-       "t": "kott",
-       "n": "Spaghetti carbonara med äggula och grana padano",
-       "en": "Spaghetti carbonara with egg yolk and grana padano"
-      },
-      {
-       "t": "veg",
-       "n": "Stekt halloumi med myntayoghurt, mixsallad och stekt potatis",
-       "en": "Fried halloumi with mint yoghurt, mixed salad and fried potatoes"
-      }
-     ],
-     "extra": "Dagens extra: Bredbars hemlagade äppelpaj och vaniljsås. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145 kr.",
-     "extra_en": "Today's extra: Bredbar's homemade apple pie with vanilla sauce. Tip: Health plate with chicken/falafel, hummus, mint yoghurt, egg, pomegranate etc., 145 SEK."
     }
    }
   },
   "matronan": {
-   "status": "fel",
-   "note": "fel vecka på sidan (v. 51)",
+   "status": "ok",
    "days": {
-    "2026-12-07": {
+    "2026-12-14": {
      "dishes": [
       {
        "t": "kott",
-       "n": "Pankostekt kycklingfilé Tonkatsu med ris, sesamcoleslaw, dijon och salladslök",
-       "en": "Panko-fried chicken fillet tonkatsu with rice, sesame coleslaw, Dijon and spring onion"
+       "n": "Wallenbergare med sprucken rödvinssås, mos, ärtor och rårörda lingon",
+       "en": "Wallenbergare (veal patty) with broken red wine sauce, mashed potatoes, peas and fresh-stirred lingonberries"
       },
       {
        "t": "fisk",
-       "n": "Örtcremebakad lax med brynt citronsmör och kokt potatis",
-       "en": "Herb-cream baked salmon with browned lemon butter and boiled potatoes"
+       "n": "Örtkrustad kummel med citroncreme, kokt potatis och gröna ärtor",
+       "en": "Herb-crusted hake with lemon cream, boiled potatoes and green peas"
       },
       {
        "t": "veg",
-       "n": "Ljummen mozzarellasallad med rostade rotsaker, avocado, bulgur samt citron-basilikavinegrette",
-       "en": "Warm mozzarella salad with roasted root vegetables, avocado, bulgur and lemon-basil vinaigrette"
+       "n": "Friterad chevre på salladsbädd med betor, honungsdijon och frön",
+       "en": "Deep-fried chèvre on a bed of salad with beetroot, honey Dijon and seeds"
       }
      ]
     },
-    "2026-12-08": {
+    "2026-12-15": {
      "dishes": [
       {
        "t": "kott",
-       "n": "Raggisar med stekt fläsk, rårörda lingon och napolisallad",
-       "en": "Raggmunk (Swedish potato pancakes) with fried pork, lingonberry jam and Napoli salad"
+       "n": "Helstekt fläskytterfilé med potatisgratäng, pepparsås och ruccola",
+       "en": "Whole roasted pork sirloin with potato gratin, pepper sauce and rocket"
       },
       {
        "t": "fisk",
-       "n": "Fish och Chips på vårt sätt med klyftpotatis, dansk remoulad, citron och picklad rödlök",
-       "en": "Our take on fish and chips with potato wedges, Danish remoulade, lemon and pickled red onion"
+       "n": "Friterad fisk med skagen, skivad rostad potatis, dill och citron",
+       "en": "Deep-fried fish with skagen (Swedish shrimp and dill mix), sliced roasted potatoes, dill and lemon"
       },
       {
        "t": "veg",
-       "n": "Ljummen mozzarellasallad med rostade rotsaker, avocado, bulgur samt citron-basilikavinegrette",
-       "en": "Warm mozzarella salad with roasted root vegetables, avocado, bulgur and lemon-basil vinaigrette"
+       "n": "Friterad chevre på salladsbädd med betor, honungsdijon och frön",
+       "en": "Deep-fried chèvre on a bed of salad with beetroot, honey Dijon and seeds"
       }
      ]
     },
-    "2026-12-09": {
+    "2026-12-16": {
      "dishes": [
       {
        "t": "kott",
-       "n": "Schnitzel med örtsmör, ärtor, rostad potatis, citron och rödvinssås",
-       "en": "Schnitzel with herb butter, peas, roasted potatoes, lemon and red wine sauce"
+       "n": "Schnitzel med örtigt vitlökssmör, bönor, rostad potatis, citron och rödvinssås",
+       "en": "Schnitzel with herby garlic butter, beans, roasted potatoes, lemon and red wine sauce"
       },
       {
        "t": "fisk",
-       "n": "Fiskgratäng med lax och kolja, räkor, kräftstjärtar och krossad potatis",
-       "en": "Fish gratin with salmon and haddock, shrimp, crayfish tails and crushed potatoes"
+       "n": "Fetacremebakad laxfilé med smörstekta betor, citron och kokt potatis",
+       "en": "Salmon fillet baked in feta cream with butter-fried beetroot, lemon and boiled potatoes"
       },
       {
        "t": "veg",
-       "n": "Stekt halloumi med krämig ajvarsås, ris och rostad paprika",
-       "en": "Fried halloumi with creamy ajvar sauce, rice and roasted pepper"
+       "n": "Lasagne med spenat och fetaost samt tomatsås",
+       "en": "Lasagne with spinach and feta and tomato sauce"
       }
      ]
     },
-    "2026-12-10": {
+    "2026-12-17": {
      "dishes": [
       {
        "t": "kott",
-       "n": "Köttbullar med mos, gräddsås, inlagd gurka och rårörda lingon",
-       "en": "Köttbullar (Swedish meatballs) with mashed potatoes, cream sauce, pickled cucumber and lingonberry jam"
+       "n": "Pljeskavica med råstekt potatis, bearnaise, ajvar, gräddfil och löksallad",
+       "en": "Pljeskavica (Balkan minced meat patty) with pan-fried potatoes, béarnaise, ajvar, sour cream and onion salad"
       },
       {
        "t": "fisk",
-       "n": "Pocherad kolja på babyspenat med champinjonsås och kokt potatis",
-       "en": "Poached haddock on baby spinach with mushroom sauce and boiled potatoes"
+       "n": "Fiskgratäng med mos, tomat, sparris och rostade frön",
+       "en": "Fish gratin with mash, tomato, asparagus and roasted seeds"
       },
       {
        "t": "veg",
-       "n": "Stekt halloumi med krämig ajvarsås, ris och rostad paprika",
-       "en": "Fried halloumi with creamy ajvar sauce, rice and roasted pepper"
+       "n": "Lasagne med spenat och fetaost samt tomatsås",
+       "en": "Lasagne with spinach and feta and tomato sauce"
       }
      ]
     },
-    "2026-12-11": {
+    "2026-12-18": {
      "dishes": [
       {
        "t": "kott",
-       "n": "Nattbakad högrev med potatisgratäng, rödvinssås, bearnaise och grönt",
-       "en": "Overnight-baked beef chuck with potato gratin, red wine sauce, bearnaise and greens"
+       "n": "Fried Chicken med bbq-sås, mango raja, rostad potatis och kålsallad",
+       "en": "Fried chicken with BBQ sauce, mango raja, roasted potatoes and cabbage salad"
       },
       {
        "t": "fisk",
-       "n": "Ångad kolja med ägg och persiljesås samt kokt potatis och citron",
-       "en": "Steamed haddock with egg and parsley sauce, boiled potatoes and lemon"
+       "n": "Pocherad kolja med brynt smör, pepparrot, handskalade räkor och krossad potatis",
+       "en": "Poached haddock with browned butter, horseradish, hand-peeled shrimp and crushed potatoes"
       },
       {
        "t": "veg",
-       "n": "Grönsaksgryta med ris, salladsost och frön",
-       "en": "Vegetable stew with rice, salad cheese and seeds"
+       "n": "Grönsaksgryta med ris, mozzarella och frön",
+       "en": "Vegetable stew with rice, mozzarella and seeds"
       }
      ]
     }
@@ -271,116 +141,106 @@
   "bramat": {
    "status": "ok",
    "days": {
-    "2026-12-07": {
+    "2026-12-14": {
      "dishes": [
       {
        "t": "kott",
-       "n": "Boeuf bourguignon med rött vin, champinjoner, syltlök serveras med potatismos",
-       "en": "Boeuf bourguignon with red wine, mushrooms and pickled onions, served with mashed potatoes"
+       "n": "Högrevsgryta med rostad vitlök, tomat och rött vin serveras med semitorkade tomater och rostad potatis",
+       "en": "Beef chuck stew with roasted garlic, tomato and red wine, served with semi-dried tomatoes and roasted potatoes"
       },
       {
        "t": "fisk",
-       "n": "Fiskgryta bouillabaisse med handskalade räkor, aioli och krutonger",
-       "en": "Bouillabaisse fish stew with hand-peeled shrimp, aioli and croutons"
+       "n": "Västerbottensgratinerad fisk med kokt potatis och gröna ärtor",
+       "en": "Fish gratinated with Västerbotten cheese (Swedish aged cheese), boiled potatoes and green peas"
       },
       {
        "t": "veg",
-       "n": "Pasta med svamp och grädde toppas med grana padano och picklad rödlök",
-       "en": "Pasta with mushrooms and cream, topped with Grana Padano and pickled red onion"
+       "n": "Vårrullar med asiatisk kålsallad och soja- och sesammajonnäs",
+       "en": "Spring rolls with Asian cabbage salad and soy and sesame mayonnaise"
       }
      ],
      "extra": "Vi bjuder på gottis till kaffet",
      "extra_en": "We treat you to sweets with your coffee"
     },
-    "2026-12-08": {
+    "2026-12-15": {
      "dishes": [
       {
        "t": "kott",
-       "n": "Asiatisk kyckling med jordnötssås, limemarinerad broccoli med basmatiris",
-       "en": "Asian chicken with peanut sauce, lime-marinated broccoli and basmati rice"
+       "n": "Nattbakad fläskkarré med plommongräddsås, kokt potatis och pressgurka",
+       "en": "Overnight-baked pork neck with plum cream sauce, boiled potatoes and pressed cucumber"
       },
       {
        "t": "fisk",
-       "n": "Havets wallenbergare med vitvinssås och kokt potatis",
-       "en": "Seafood wallenbergare (fish patty) with white wine sauce and boiled potatoes"
-      },
-      {
-       "t": "veg",
-       "n": "Lins- och halloumi tikki masala med basmatiris och limeyoghurt",
-       "en": "Lentil and halloumi tikka masala with basmati rice and lime yoghurt"
-      }
-     ],
-     "extra": "Vi bjuder på gottis till kaffet",
-     "extra_en": "We treat you to sweets with your coffee"
-    },
-    "2026-12-09": {
-     "dishes": [
-      {
-       "t": "kott",
-       "n": "Schnitzel med café de parissmör, rödvinssås och rostad potatis",
-       "en": "Schnitzel with café de Paris butter, red wine sauce and roasted potatoes"
-      },
-      {
-       "t": "fisk",
-       "n": "Saffransdoftande fiskgryta med handskalde räkor, aioli och krutonger",
+       "n": "Saffransdoftande fiskgryta med handskalade räkor, aioli och krutonger",
        "en": "Saffron-scented fish stew with hand-peeled shrimp, aioli and croutons"
       },
       {
-       "t": "kott",
-       "n": "Burrito med quornfärs och bönor med avokadokräm, picklad lök och nachos",
-       "en": "Burrito with Quorn mince and beans, avocado cream, pickled onion and nachos"
+       "t": "veg",
+       "n": "Indisk lins- och halloumigryta serveras med basmatiris",
+       "en": "Indian lentil and halloumi stew served with basmati rice"
       }
      ],
      "extra": "Vi bjuder på gottis till kaffet",
      "extra_en": "We treat you to sweets with your coffee"
     },
-    "2026-12-10": {
+    "2026-12-16": {
      "dishes": [
       {
        "t": "kott",
-       "n": "Yakiniku med basmatiris, purjolök och sesamkräm",
-       "en": "Yakiniku with basmati rice, leek and sesame cream"
+       "n": "Kycklingwok med chili, soja och ingefära serveras med basmatiris och cashewnötter",
+       "en": "Chicken wok with chili, soy and ginger, served with basmati rice and cashew nuts"
       },
       {
        "t": "fisk",
-       "n": "Ugnsbakad fisk med sanderfjordsås, kokt potatis och gröna ärtor",
-       "en": "Oven-baked fish with sanderfjord sauce (creamy white wine sauce), boiled potatoes and green peas"
+       "n": "Panerad fisk serveras med tartarsås och kokt potatis",
+       "en": "Breaded fish served with tartar sauce and boiled potatoes"
       },
       {
        "t": "veg",
-       "n": "Fritters med svamp, västerbottensost och dill med bulgursallad",
-       "en": "Fritters with mushroom, Västerbotten cheese and dill, with bulgur salad"
-      },
+       "n": "Marockansk gryta med saffran, aubergine, tomat och kikärtor serveras med fetaostkräm och granatäppelsallad",
+       "en": "Moroccan stew with saffron, aubergine, tomato and chickpeas, served with feta cream and pomegranate salad"
+      }
+     ],
+     "extra": "Vi bjuder på gottis till kaffet",
+     "extra_en": "We treat you to sweets with your coffee"
+    },
+    "2026-12-17": {
+     "dishes": [
       {
        "t": "kott",
-       "n": "Och örtkräm",
-       "en": "And herb cream"
+       "n": "Kalvgryta med svamp, grädde och svartpeppar serveras med rostad potatis",
+       "en": "Veal stew with mushrooms, cream and black pepper, served with roasted potatoes"
+      },
+      {
+       "t": "fisk",
+       "n": "Saffransdoftande fiskgryta med handskalade räkor, aioli och krutonger",
+       "en": "Saffron-scented fish stew with hand-peeled shrimp, aioli and croutons"
+      },
+      {
+       "t": "veg",
+       "n": "Spenat- och ricottatortellini med gräddig tomatsås och grana padano",
+       "en": "Spinach and ricotta tortellini with creamy tomato sauce and Grana Padano"
       }
      ],
      "extra": "Vi bjuder på pannkakor med tillbehör",
      "extra_en": "We treat you to pancakes with toppings"
     },
-    "2026-12-11": {
+    "2026-12-18": {
      "dishes": [
       {
        "t": "kott",
-       "n": "Nattbakad kalvtritip med chilibearnaise, rödvinssås och rostad potatis",
-       "en": "Overnight-baked veal tri-tip with chili bearnaise, red wine sauce and roasted potatoes"
+       "n": "Nattbakad kalvtritip med bearnaise, rödvinssås och rostad potatis",
+       "en": "Overnight-baked veal tri-tip with béarnaise, red wine sauce and roasted potatoes"
       },
       {
        "t": "fisk",
-       "n": "Pasta med kräftstjärtar, vitt vin, babyspenat och grädde",
-       "en": "Pasta with crayfish tails, white wine, baby spinach and cream"
+       "n": "Pasta med heta kräftstjärtar toppas med grana padano",
+       "en": "Pasta with hot crayfish tails topped with Grana Padano"
       },
       {
-       "t": "kott",
-       "n": "Toppas med grana padano",
-       "en": "Topped with grana padano"
-      },
-      {
-       "t": "kott",
-       "n": "Arranchini smaksatt med saffran serveras med grillade grönsaker och tomatsås",
-       "en": "Arancini flavoured with saffron, served with grilled vegetables and tomato sauce"
+       "t": "veg",
+       "n": "Bakad chevreost serveras med rostade rödbetor och honungskräm",
+       "en": "Baked chèvre served with roasted beetroot and honey cream"
       }
      ],
      "extra": "Fredagsgottis - Äppelpaj med vaniljsås",
@@ -391,106 +251,106 @@
   "greven": {
    "status": "ok",
    "days": {
-    "2026-12-07": {
+    "2026-12-14": {
      "dishes": [
       {
        "t": "veg",
-       "n": "Färsk Torteloni med tomatsås, rostade grönsaker och pesto",
-       "en": "Fresh torteloni with tomato sauce, roasted vegetables and pesto"
+       "n": "Svamp risotto med ruccola och rostad vitlöksbuljong",
+       "en": "Mushroom risotto with arugula and roasted garlic broth"
       },
       {
        "t": "fisk",
-       "n": "Stekt panerad flundra med västkuströra, citron och kokt potatis",
-       "en": "Fried breaded flounder with West Coast shrimp salad (västkuströra), lemon and boiled potatoes"
+       "n": "Stekt panerad flundra med remouladsås, citron och kokt potatis",
+       "en": "Fried breaded flounder with remoulade sauce, lemon and boiled potatoes"
       },
       {
        "t": "kott",
-       "n": "Fläsk piccata med tomatsås, tagliatelle och pesto",
-       "en": "Pork piccata with tomato sauce, tagliatelle and pesto"
+       "n": "Färsbiff med brynt lök, rödvinssås, stekt ägg och potatismos",
+       "en": "Färsbiff (Swedish minced beef steak) with browned onion, red wine sauce, fried egg and mashed potatoes"
       }
      ],
      "extra": "Flera sallader varje dag",
      "extra_en": "Several salads every day"
     },
-    "2026-12-08": {
+    "2026-12-15": {
      "dishes": [
       {
        "t": "veg",
-       "n": "Örtstekt zuchini med fänkålstzatziki, paprikacremé och rostad potatis",
-       "en": "Herb-fried zucchini with fennel tzatziki, pepper cream and roasted potatoes"
+       "n": "Pestobakad blomkål med tomatsås och risonisallad",
+       "en": "Pesto-baked cauliflower with tomato sauce and orzo salad"
       },
       {
        "t": "fisk",
-       "n": "Örthalstrad kummelfilé med fänkålstzatziki, paprikacremé och rostad potatis",
-       "en": "Herb-grilled hake fillet with fennel tzatziki, pepper cream and roasted potatoes"
+       "n": "Pestobakad kummelfilé med tomatsås och risonisallad",
+       "en": "Pesto-baked hake fillet with tomato sauce and orzo salad"
       },
       {
        "t": "kott",
-       "n": "Wallenbergare med lingon, skirat smör, ärtor och potatismos",
-       "en": "Wallenbergare (veal patty) with lingonberries, melted butter, peas and mashed potatoes"
+       "n": "Fläsknoisette med grönpepparsås, råstektpotatis och honungsrostad morot",
+       "en": "Pork noisette with green pepper sauce, pan-fried potatoes and honey-roasted carrot"
       }
      ],
      "extra": "Flera sallader varje dag",
      "extra_en": "Several salads every day"
     },
-    "2026-12-09": {
+    "2026-12-16": {
      "dishes": [
       {
        "t": "veg",
-       "n": "Tandooribakad blomkål med stekt ris och picklad rödlök",
-       "en": "Tandoori-baked cauliflower with fried rice and pickled red onion"
-      },
-      {
-       "t": "fisk",
-       "n": "Lättrimmad koljafilé med räkor, pepparrot, skirat smör och kokt potatis",
-       "en": "Lightly cured haddock fillet with shrimp, horseradish, melted butter and boiled potatoes"
+       "n": "Stängt",
+       "en": "Closed"
       },
       {
        "t": "kott",
-       "n": "Ungersk nötgulasch med gräddfil, saltgurka, persiljekrossad potatis",
-       "en": "Hungarian beef goulash with sour cream, pickled cucumber and parsley-crushed potatoes"
+       "n": "Stängt",
+       "en": "Closed"
+      },
+      {
+       "t": "kott",
+       "n": "Stängt",
+       "en": "Closed"
       }
      ],
      "extra": "Flera sallader varje dag",
      "extra_en": "Several salads every day"
     },
-    "2026-12-10": {
+    "2026-12-17": {
      "dishes": [
       {
        "t": "veg",
-       "n": "Fetaost fritata med mojo rojo, oliver och kronärtskocka",
-       "en": "Feta frittata with mojo rojo, olives and artichoke"
+       "n": "Caneloni med spenat, ricotta och parmesan",
+       "en": "Cannelloni with spinach, ricotta and Parmesan"
       },
       {
        "t": "fisk",
-       "n": "Sydfransk fisk- och skaldjursgryta med saffranaioli och surdegskrutonger",
-       "en": "South French fish and shellfish stew with saffron aioli and sourdough croutons"
+       "n": "Krämig fisk- och skaldjursgryta med blekselleri, cocktailtomat och citruscréme",
+       "en": "Creamy fish and shellfish stew with celery, cherry tomatoes and citrus crème"
       },
       {
        "t": "kott",
-       "n": "Helstekt fläskfilé med mojo rojo, oliver, kronärtskocka och rostad potatis",
-       "en": "Whole-roasted pork tenderloin with mojo rojo, olives, artichoke and roasted potatoes"
+       "n": "Kalvfärslimpa med svampsås, pressgurka och potatismos",
+       "en": "Veal meatloaf with mushroom sauce, pressed cucumber and mashed potatoes"
       }
      ],
      "extra": "Flera sallader varje dag",
      "extra_en": "Several salads every day"
     },
-    "2026-12-11": {
+    "2026-12-18": {
      "dishes": [
       {
        "t": "veg",
-       "n": "Tomat- och mozzarella paj med pesto dressing",
-       "en": "Tomato and mozzarella pie with pesto dressing"
-      },
-      {
-       "t": "fisk",
-       "n": "Stekt senapsströmming med skirat smör, lingon, citron och potatismos",
-       "en": "Fried mustard Baltic herring with melted butter, lingonberries, lemon and mashed potatoes"
+       "n": "Rödbetsfalafel med bakad tomat och tzatziki",
+       "en": "Beetroot falafel with baked tomato and tzatziki"
       },
       {
        "t": "kott",
-       "n": "Hamburgare med bearnaise, tomat, saltgurka och pommes",
-       "en": "Hamburger with bearnaise, tomato, pickled cucumber and fries"
+       "n": "Kycklingschnitzel med basilikabuljong, citron och risotto",
+       "en": "Chicken schnitzel with basil broth, lemon and risotto"
+      },
+      {
+       "t": "kott",
+       "n": "Helstektfläskfilé med mozzarella, bakad tomat, chilibearnaise samt rostad majs, bacon och pommés",
+       "en": "Whole roasted pork tenderloin with mozzarella, baked tomato, chili béarnaise, roasted corn, bacon and fries"
       }
      ],
      "extra": "Flera sallader varje dag",
@@ -501,206 +361,33 @@
   "kitchenclub": {
    "status": "ok",
    "days": {
-    "2026-12-07": {
+    "2026-12-14": {
      "dishes": [
       {
        "t": "veg",
-       "n": "Växtbaserad lasagne med fetaost, spenat",
-       "en": "Plant-based lasagne with feta cheese and spinach"
+       "n": "Italienska grönsaksfritters med citron och basilikasmetana",
+       "en": "Italian vegetable fritters with lemon and basil sour cream"
       },
       {
        "t": "fisk",
-       "n": "Pocherad kummel med skaldjurssås",
-       "en": "Poached hake with shellfish sauce"
+       "n": "Havets Wallenbergare med skaldjursvelouté, gröna ärtor",
+       "en": "Wallenbergare of the sea (seafood patty) with shellfish velouté and green peas"
       },
       {
        "t": "kott",
-       "n": "Helstekt fläskytterfilé med grönpepparsås, dragon",
-       "en": "Whole-roasted pork sirloin with green pepper sauce and tarragon"
+       "n": "Pulled beef med briochebröd, coleslaw",
+       "en": "Pulled beef with brioche bread and coleslaw"
       }
      ],
-     "extra": "Dagens tips: pocherad kummel",
-     "extra_en": "Today's tip: poached hake"
-    },
-    "2026-12-08": {
-     "dishes": [
-      {
-       "t": "veg",
-       "n": "Kikärtscurry med tofu, kokosmjölk",
-       "en": "Chickpea curry with tofu and coconut milk"
-      },
-      {
-       "t": "fisk",
-       "n": "Linguinepasta med vannameiräkor, tomat, basilika",
-       "en": "Linguine pasta with vannamei shrimp, tomato and basil"
-      },
-      {
-       "t": "kott",
-       "n": "Grillad kyckling med korean black peppersauce",
-       "en": "Grilled chicken with Korean black pepper sauce"
-      }
-     ],
-     "extra": "Dagens tips: linguinepasta",
-     "extra_en": "Today's tip: linguine pasta"
-    },
-    "2026-12-09": {
-     "dishes": [
-      {
-       "t": "veg",
-       "n": "No meat fajitas med libabröd, avacadoröra",
-       "en": "No-meat fajitas with libabröd (soft flatbread), avocado spread"
-      },
-      {
-       "t": "fisk",
-       "n": "Krämig fiskgryta med fänkål, aioli",
-       "en": "Creamy fish stew with fennel, aioli"
-      },
-      {
-       "t": "kott",
-       "n": "Pannbiff med ölbrässerad lök, lingon",
-       "en": "Pannbiff (Swedish beef patty) with beer-braised onions, lingonberries"
-      }
-     ],
-     "extra": "Dagens tips: krämig fiskgryta",
-     "extra_en": "Today's tip: creamy fish stew"
-    },
-    "2026-12-10": {
-     "dishes": [
-      {
-       "t": "veg",
-       "n": "Skaldjurssoppa med räkor, pannkakor, sylt, vaniljvisp",
-       "en": "Seafood soup with shrimp, pancakes, jam, vanilla whipped cream"
-      },
-      {
-       "t": "fisk",
-       "n": "Sotad lax med wasabimajonnäs, chiligurka",
-       "en": "Smoked salmon with wasabi mayonnaise, chili pickle"
-      },
-      {
-       "t": "kott",
-       "n": "Apelsin och ingefärsstekt fläsksida med asiatisk grönkålssallad",
-       "en": "Orange and ginger-fried pork belly with Asian kale salad"
-      },
-      {
-       "t": "kott",
-       "n": "Fried rice med soja strips",
-       "en": "Fried rice with soy strips"
-      }
-     ],
-     "extra": "Dagens tips: sotad lax",
-     "extra_en": "Today's tip: smoked salmon"
-    },
-    "2026-12-11": {
-     "dishes": [
-      {
-       "t": "veg",
-       "n": "Tofu och kikärtsgryta med kokosgrädde",
-       "en": "Tofu and chickpea stew with coconut cream"
-      },
-      {
-       "t": "fisk",
-       "n": "Stekta vannameiräkor med pasta i krämig skaldjurssås",
-       "en": "Pan-fried vannamei shrimp with pasta in a creamy shellfish sauce"
-      },
-      {
-       "t": "kott",
-       "n": "Strimlad kyckling med mexican style, nachos, avocadokräm",
-       "en": "Shredded Mexican-style chicken, nachos, avocado cream"
-      }
-     ],
-     "extra": "Dagens tips: stekta vannameiräkor",
-     "extra_en": "Today's tip: pan-fried vannamei shrimp"
+     "extra": "Dagens tips: havets Wallenbergare",
+     "extra_en": "Today's tip: Wallenbergare of the sea (seafood patty)"
     }
    }
   },
   "lillaangel": {
-   "status": "ok",
-   "days": {
-    "2026-12-08": {
-     "dishes": [
-      {
-       "t": "kott",
-       "n": "Stekt fläskfilé med kokt potatis, sparris och gröna ärtor",
-       "en": "Fried pork tenderloin with boiled potatoes, asparagus and green peas"
-      },
-      {
-       "t": "fisk",
-       "n": "Ugnsbakad lax med saffranssås, potatismos och stekta grönsaker",
-       "en": "Oven-baked salmon with saffron sauce, mashed potatoes and fried vegetables"
-      },
-      {
-       "t": "veg",
-       "n": "Vegetarisk hamburgare med pommes frites och bearnaisesås",
-       "en": "Vegetarian hamburger with french fries and bearnaise sauce"
-      }
-     ],
-     "extra": "Pasta varje dag: kycklingpasta; biffpasta; oxfilépasta",
-     "extra_en": "Pasta every day: chicken pasta; beef pasta; beef tenderloin pasta"
-    },
-    "2026-12-09": {
-     "dishes": [
-      {
-       "t": "kott",
-       "n": "Pannbiff med champinjonsås, potatismos, rårörda lingon och pressgurka",
-       "en": "Pannbiff (Swedish pan-fried beef patty) with mushroom sauce, mashed potatoes, raw-stirred lingonberries and pressgurka (pickled cucumber salad)"
-      },
-      {
-       "t": "fisk",
-       "n": "Friterad torsk med citronsås och kokt potatis",
-       "en": "Deep-fried cod with lemon sauce and boiled potatoes"
-      },
-      {
-       "t": "veg",
-       "n": "Vegetarisk hamburgare med pommes frites och bearnaisesås",
-       "en": "Vegetarian hamburger with french fries and bearnaise sauce"
-      }
-     ],
-     "extra": "Pasta varje dag: kycklingpasta; biffpasta; oxfilépasta",
-     "extra_en": "Pasta every day: chicken pasta; beef pasta; beef tenderloin pasta"
-    },
-    "2026-12-10": {
-     "dishes": [
-      {
-       "t": "kott",
-       "n": "Fläskschnitzel med potatismos, rödvinssås, gröna ärtor och citron",
-       "en": "Pork schnitzel with mashed potatoes, red wine sauce, green peas and lemon"
-      },
-      {
-       "t": "fisk",
-       "n": "Stekt torsk med potatismos, kaprissås och broccoli",
-       "en": "Fried cod with mashed potatoes, caper sauce and broccoli"
-      },
-      {
-       "t": "veg",
-       "n": "Vegetarisk hamburgare med pommes frites och bearnaisesås",
-       "en": "Vegetarian hamburger with french fries and bearnaise sauce"
-      }
-     ],
-     "extra": "Pasta varje dag: kycklingpasta; biffpasta; oxfilépasta",
-     "extra_en": "Pasta every day: chicken pasta; beef pasta; beef tenderloin pasta"
-    },
-    "2026-12-11": {
-     "dishes": [
-      {
-       "t": "kott",
-       "n": "Entrecôte med pommes frites, rödvinssås och bearnaisesås",
-       "en": "Entrecôte with french fries, red wine sauce and bearnaise sauce"
-      },
-      {
-       "t": "fisk",
-       "n": "Stekt lax med potatismos och dill- och citronsås",
-       "en": "Fried salmon with mashed potatoes and dill and lemon sauce"
-      },
-      {
-       "t": "veg",
-       "n": "Vegetarisk hamburgare med pommes frites och bearnaisesås",
-       "en": "Vegetarian hamburger with french fries and bearnaise sauce"
-      }
-     ],
-     "extra": "Pasta varje dag: kycklingpasta; biffpasta; oxfilépasta",
-     "extra_en": "Pasta every day: chicken pasta; beef pasta; beef tenderloin pasta"
-    }
-   }
+   "status": "fel",
+   "note": "fel vecka på sidan (v. 50)",
+   "days": {}
   }
  }
 }
