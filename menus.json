@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:43:44+01:00",
+ "updated": "2026-12-14T09:43:51+01:00",
  "week": 51,
  "restaurants": {
   "bredbar": {
@@ -14,8 +14,8 @@
       },
       {
        "t": "kott",
-       "n": "Fläsknoisetter \"black och white\" m bea, rödvinsås och skirat smör",
-       "en": "Pork noisettes \"black and white\" with béarnaise, red wine sauce and melted butter"
+       "n": "Fläsknoisetter \"black och white\" m bea, rödvinsås och råstekt potatis",
+       "en": "Pork noisettes \"black and white\" with béarnaise, red wine sauce and råstekt potatis (Swedish pan-fried potatoes)"
       },
       {
        "t": "kott",
@@ -29,8 +29,8 @@
       },
       {
        "t": "veg",
-       "n": "Tikka masala med basmatiris",
-       "en": "Tikka masala with basmati rice"
+       "n": "Tikka masala med halloumi och basmatiris",
+       "en": "Tikka masala with halloumi and basmati rice"
       }
      ],
      "extra": "Dagens extra: IDAG BJUDS DET PÅ BREDBARS HEMLAGADE MJUKA KAKOR. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145kr.",
