@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:06:03+01:00",
+ "updated": "2026-12-15T00:24:57+01:00",
  "week": 51,
  "restaurants": {
   "bredbar": {
@@ -35,6 +35,37 @@
      ],
      "extra": "Dagens extra: IDAG BJUDS DET PÅ BREDBARS HEMLAGADE MJUKA KAKOR. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145kr.",
      "extra_en": "Today's extra: TODAY WE'RE SERVING BREDBAR'S HOMEMADE SOFT COOKIES. Tip: Health plate with chicken/falafel, hummus, mint yoghurt, egg, pomegranate etc., 145 SEK."
+    },
+    "2026-12-15": {
+     "dishes": [
+      {
+       "t": "kott",
+       "n": "Raggmunk och fläsk serveras med lingon - alternativt löksås och kokt potatis",
+       "en": "Raggmunk (Swedish potato pancakes) and pork served with lingonberries - or onion sauce and boiled potatoes"
+      },
+      {
+       "t": "kott",
+       "n": "Grekiska oxfärsbiffar \"bifteki\" med tzatziki, rösti och rödvinsås",
+       "en": "Greek beef patties \"bifteki\" with tzatziki, rösti and red wine sauce"
+      },
+      {
+       "t": "kott",
+       "n": "Biff stroganoff med gräddfil, basmatiris och saltgurka",
+       "en": "Beef stroganoff with sour cream, basmati rice and pickled cucumber"
+      },
+      {
+       "t": "fisk",
+       "n": "Ugnsbakad färsk koljafilé med skirat smör, kapris, rödbetor och mos",
+       "en": "Oven-baked fresh haddock fillet with melted butter, capers, beetroot and mashed potatoes"
+      },
+      {
+       "t": "veg",
+       "n": "* Halloumi raggmunk serveras med lingonkeso och mixsallad",
+       "en": "* Halloumi raggmunk (Swedish potato pancakes) served with lingonberry cottage cheese and mixed salad"
+      }
+     ],
+     "extra": "Dagens extra: IDAG BJUDS DET PÅ BREDBARS HEMLAGADE MJUKA KAKOR. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145 kr.",
+     "extra_en": "Extra of the day: TODAY BREDBAR'S HOMEMADE SOFT COOKIES ARE ON THE HOUSE. Tip: Health plate with chicken/falafel, hummus, mint yoghurt, egg, pomegranate etc., 145 SEK."
     }
    }
   },
@@ -359,7 +390,8 @@
    }
   },
   "kitchenclub": {
-   "status": "ok",
+   "status": "fel",
+   "note": "Dagens meny syns inte än",
    "days": {
     "2026-12-14": {
      "dishes": [
@@ -385,9 +417,87 @@
    }
   },
   "lillaangel": {
-   "status": "fel",
-   "note": "fel vecka på sidan (v. 50)",
-   "days": {}
+   "status": "ok",
+   "days": {
+    "2026-12-15": {
+     "dishes": [
+      {
+       "t": "kott",
+       "n": "Biff bourguignon med jasminris",
+       "en": "Beef bourguignon with jasmine rice"
+      },
+      {
+       "t": "fisk",
+       "n": "Panerad spättafilé med potatismos, gröna ärtor och brynt smör",
+       "en": "Breaded plaice fillet with mashed potatoes, green peas and browned butter"
+      },
+      {
+       "t": "veg",
+       "n": "Vegetarisk hamburgare med pommes frites och bearnaisesås",
+       "en": "Vegetarian burger with french fries and bearnaise sauce"
+      }
+     ],
+     "extra": "Pasta varje dag: pasta Bolognese; kycklingpasta; oxfilépasta; biffpasta",
+     "extra_en": "Pasta every day: pasta Bolognese; chicken pasta; beef tenderloin pasta; beef pasta"
+    },
+    "2026-12-16": {
+     "dishes": [
+      {
+       "t": "kott",
+       "n": "Kycklingcurry med jasminris och stekta grönsaker",
+       "en": "Chicken curry with jasmine rice and fried vegetables"
+      },
+      {
+       "t": "fisk",
+       "n": "Hemlagad fiskgryta med saffran med gräddfil och krutonger",
+       "en": "Homemade fish stew with saffron, served with sour cream and croutons"
+      },
+      {
+       "t": "veg",
+       "n": "Vegetarisk hamburgare med pommes frites och bearnaisesås",
+       "en": "Vegetarian burger with french fries and bearnaise sauce"
+      }
+     ],
+     "extra": "Pasta varje dag: pasta Bolognese; kycklingpasta; oxfilépasta; biffpasta",
+     "extra_en": "Pasta every day: pasta Bolognese; chicken pasta; beef tenderloin pasta; beef pasta"
+    },
+    "2026-12-17": {
+     "dishes": [
+      {
+       "t": "kott",
+       "n": "Pannbiff med potatismos, gräddsås, rårörda lingon och pressgurka",
+       "en": "Pannbiff (Swedish pan-fried beef patty) with mashed potatoes, cream sauce, lingonberry preserve and pressed cucumber"
+      },
+      {
+       "t": "fisk",
+       "n": "Stekt torsk med potatismos, citronsås och stekta grönsaker",
+       "en": "Fried cod with mashed potatoes, lemon sauce and fried vegetables"
+      },
+      {
+       "t": "kott",
+       "n": "Grillad flankstek med pommes frites, rödvinssås och bearnaisesås",
+       "en": "Grilled flank steak with french fries, red wine sauce and bearnaise sauce"
+      },
+      {
+       "t": "kott",
+       "n": "Grillad entrecôte med pommes frites, rödvinssås och bearnaisesås",
+       "en": "Grilled entrecôte with french fries, red wine sauce and bearnaise sauce"
+      },
+      {
+       "t": "kott",
+       "n": "Grillad biff med pommes frites, rödvinssås och bearnaisesås",
+       "en": "Grilled beef with french fries, red wine sauce and bearnaise sauce"
+      },
+      {
+       "t": "veg",
+       "n": "Vegetarisk hamburgare med pommes frites och bearnaisesås",
+       "en": "Vegetarian burger with french fries and bearnaise sauce"
+      }
+     ],
+     "extra": "Pasta varje dag: pasta Bolognese; kycklingpasta; oxfilépasta; biffpasta",
+     "extra_en": "Pasta every day: pasta Bolognese; chicken pasta; beef tenderloin pasta; beef pasta"
+    }
+   }
   }
  }
 }
