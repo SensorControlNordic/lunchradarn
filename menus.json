@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:24:57+01:00",
+ "updated": "2026-12-15T02:23:53+01:00",
  "week": 51,
  "restaurants": {
   "bredbar": {
@@ -390,8 +390,7 @@
    }
   },
   "kitchenclub": {
-   "status": "fel",
-   "note": "Dagens meny syns inte än",
+   "status": "ok",
    "days": {
     "2026-12-14": {
      "dishes": [
@@ -413,11 +412,33 @@
      ],
      "extra": "Dagens tips: havets Wallenbergare",
      "extra_en": "Today's tip: Wallenbergare of the sea (seafood patty)"
+    },
+    "2026-12-15": {
+     "dishes": [
+      {
+       "t": "veg",
+       "n": "Växtbaserad pastagratäng med tomat, spenat, ost",
+       "en": "Plant-based pasta gratin with tomato, spinach and cheese"
+      },
+      {
+       "t": "fisk",
+       "n": "Tkc´s fiskgryta med limeaioli, räkor",
+       "en": "Tkc's fish stew with lime aioli and shrimp"
+      },
+      {
+       "t": "kott",
+       "n": "Gulasch på bogfläsk med smetana, surkål",
+       "en": "Goulash made with pork shoulder, with smetana (sour cream) and sauerkraut"
+      }
+     ],
+     "extra": "Dagens tips: tkc´s fiskgryta",
+     "extra_en": "Today's tip: tkc's fish stew"
     }
    }
   },
   "lillaangel": {
-   "status": "ok",
+   "status": "fel",
+   "note": "(Caused by NewConnectionError(\"HTTPSConnection(host='www.lillaangel.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
    "days": {
     "2026-12-15": {
      "dishes": [
