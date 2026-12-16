@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:05:53+01:00",
+ "updated": "2026-12-16T02:32:45+01:00",
  "week": 51,
  "restaurants": {
   "bredbar": {
@@ -62,6 +62,37 @@
        "t": "veg",
        "n": "* Halloumi raggmunk serveras med lingonkeso och mixsallad",
        "en": "* Halloumi raggmunk (Swedish potato pancakes) served with lingonberry cottage cheese and mixed salad"
+      }
+     ],
+     "extra": "Dagens extra: IDAG BJUDS DET PÅ BREDBARS HEMLAGADE MJUKA KAKOR. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145 kr.",
+     "extra_en": "Extra of the day: TODAY BREDBAR'S HOMEMADE SOFT COOKIES ARE ON THE HOUSE. Tip: Health plate with chicken/falafel, hummus, mint yoghurt, egg, pomegranate etc., 145 SEK."
+    },
+    "2026-12-16": {
+     "dishes": [
+      {
+       "t": "kott",
+       "n": "Krispig panko panerad kycklingschnitzel med rödvinsås, coleslow och stekt potatis",
+       "en": "Crispy panko-breaded chicken schnitzel with red wine sauce, coleslaw and fried potatoes"
+      },
+      {
+       "t": "kott",
+       "n": "Bredbars hemlagade kalvköttbullar med gräddsås, lingon, pressgurka och mos",
+       "en": "Bredbar's homemade veal meatballs (köttbullar) with cream sauce, lingonberries, pressed cucumber and mashed potatoes"
+      },
+      {
+       "t": "kott",
+       "n": "Hemlagad lasagne \"al forno\" med tomatsås, ruccola och grana padano",
+       "en": "Homemade lasagne al forno with tomato sauce, rocket and grana padano"
+      },
+      {
+       "t": "fisk",
+       "n": "Ugnsbakad laxfilé med hummersås, marinerade räkor och mos",
+       "en": "Oven-baked salmon fillet with lobster sauce, marinated shrimp and mashed potatoes"
+      },
+      {
+       "t": "veg",
+       "n": "Färsk fylld ricotta och spenat tortellini med tomatsås, pinjenötter och grana padano",
+       "en": "Fresh tortellini filled with ricotta and spinach, with tomato sauce, pine nuts and grana padano"
       }
      ],
      "extra": "Dagens extra: IDAG BJUDS DET PÅ BREDBARS HEMLAGADE MJUKA KAKOR. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145 kr.",
@@ -433,6 +464,27 @@
      ],
      "extra": "Dagens tips: tkc´s fiskgryta",
      "extra_en": "Today's tip: tkc's fish stew"
+    },
+    "2026-12-16": {
+     "dishes": [
+      {
+       "t": "veg",
+       "n": "Palak Dal (linser) med gurkraita, paneer (ost)",
+       "en": "Palak dal (lentils) with cucumber raita and paneer (cheese)"
+      },
+      {
+       "t": "fisk",
+       "n": "Pestobakad spättafilé med örtsås, spenat",
+       "en": "Pesto-baked plaice fillet with herb sauce and spinach"
+      },
+      {
+       "t": "kott",
+       "n": "Wokad kyckling med hoisinsås, rostade jordnötter",
+       "en": "Wok-fried chicken with hoisin sauce and roasted peanuts"
+      }
+     ],
+     "extra": "Dagens tips: pestobakad spättafilé",
+     "extra_en": "Today's special: pesto-baked plaice fillet"
     }
    }
   },
