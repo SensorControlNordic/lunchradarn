@@ -1,10 +1,9 @@
 {
- "updated": "2026-12-16T08:44:08+01:00",
+ "updated": "2026-12-16T09:43:55+01:00",
  "week": 51,
  "restaurants": {
   "bredbar": {
-   "status": "fel",
-   "note": "a/ (Caused by NewConnectionError(\"HTTPSConnection(host='bredbarsolna.se', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+   "status": "ok",
    "days": {
     "2026-12-14": {
      "dishes": [
@@ -312,8 +311,7 @@
    }
   },
   "greven": {
-   "status": "fel",
-   "note": " NewConnectionError(\"HTTPSConnection(host='xn--grevenochbetjnten-2qb.se', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+   "status": "ok",
    "days": {
     "2026-12-14": {
      "dishes": [
