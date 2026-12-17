@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:46:25+01:00",
+ "updated": "2026-12-17T06:43:51+01:00",
  "week": 51,
  "restaurants": {
   "bredbar": {
@@ -97,6 +97,42 @@
      ],
      "extra": "Dagens extra: IDAG BJUDS DET PÅ BREDBARS HEMLAGADE MJUKA KAKOR. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145 kr.",
      "extra_en": "Extra of the day: TODAY BREDBAR'S HOMEMADE SOFT COOKIES ARE ON THE HOUSE. Tip: Health plate with chicken/falafel, hummus, mint yoghurt, egg, pomegranate etc., 145 SEK."
+    },
+    "2026-12-17": {
+     "dishes": [
+      {
+       "t": "kott",
+       "n": "Skomakarlåda oxfärsbiff med stekt ägg, rödvinsås, bacon och potatispuré",
+       "en": "Skomakarlåda (cobbler's box) beef patty with fried egg, red wine sauce, bacon and mashed potatoes"
+      },
+      {
+       "t": "kott",
+       "n": "Fransk högrevsgryta \"du chef\" med basmatiris",
+       "en": "French beef stew \"du chef\" with basmati rice"
+      },
+      {
+       "t": "kott",
+       "n": "Stekt örtmarinerad kycklingfilé med sweetchilisås, cashewnötter och basmatiris",
+       "en": "Fried herb-marinated chicken fillet with sweet chili sauce, cashew nuts and basmati rice"
+      },
+      {
+       "t": "fisk",
+       "n": "Stekt gösfilé med skagenröra och dillslungad potatis",
+       "en": "Fried pike-perch fillet with skagenröra (Swedish shrimp salad) and dill-tossed potatoes"
+      },
+      {
+       "t": "soppa",
+       "n": "Kantarellsoppa",
+       "en": "Chanterelle soup"
+      },
+      {
+       "t": "veg",
+       "n": "Zucchinibiffar med myntayoghurt, mixsallad och bulgur",
+       "en": "Zucchini patties with mint yoghurt, mixed salad and bulgur"
+      }
+     ],
+     "extra": "Dagens extra: IDAG BJUDS DET PÅ BREDBARS HEMLAGADE PANNKAKSBUFFÉ och PASSANDE TILLBEHÖR. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145 kr.",
+     "extra_en": "Today's extra: TODAY BREDBAR SERVES ITS HOMEMADE PANCAKE BUFFET with matching accompaniments. Tip: Health plate with chicken/falafel, hummus, mint yoghurt, egg, pomegranate etc., 145 SEK."
     }
    }
   },
@@ -485,6 +521,27 @@
      ],
      "extra": "Dagens tips: pestobakad spättafilé",
      "extra_en": "Today's special: pesto-baked plaice fillet"
+    },
+    "2026-12-17": {
+     "dishes": [
+      {
+       "t": "veg",
+       "n": "Ärtsoppa med fläsk/rökt tofu med pannkakor, sylt, vaniljvisp",
+       "en": "Ärtsoppa (Swedish yellow pea soup) with pork/smoked tofu, served with pancakes, jam and whipped vanilla cream"
+      },
+      {
+       "t": "fisk",
+       "n": "Pankopanerad kummel med curryremoulad",
+       "en": "Panko-breaded hake with curry remoulade"
+      },
+      {
+       "t": "kott",
+       "n": "Italienska köttbullar med basilika, tomat",
+       "en": "Italian meatballs with basil and tomato"
+      }
+     ],
+     "extra": "Dagens tips: pankopanerad kummel",
+     "extra_en": "Today's tip: panko-breaded hake"
     }
    }
   },
