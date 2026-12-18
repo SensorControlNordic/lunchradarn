@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:16:00+01:00",
+ "updated": "2026-12-18T06:43:44+01:00",
  "week": 51,
  "restaurants": {
   "bredbar": {
@@ -133,6 +133,37 @@
      ],
      "extra": "Dagens extra: IDAG BJUDS DET PÅ BREDBARS HEMLAGADE PANNKAKSBUFFÉ och PASSANDE TILLBEHÖR. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145 kr.",
      "extra_en": "Today's extra: TODAY BREDBAR SERVES ITS HOMEMADE PANCAKE BUFFET with matching accompaniments. Tip: Health plate with chicken/falafel, hummus, mint yoghurt, egg, pomegranate etc., 145 SEK."
+    },
+    "2026-12-18": {
+     "dishes": [
+      {
+       "t": "kott",
+       "n": "Bredbars schnitzel serveras med lökanjovis mix, bea, rödvinssås och stekt potatis",
+       "en": "Bredbar's schnitzel served with onion and anchovy mix, béarnaise, red wine sauce and fried potatoes"
+      },
+      {
+       "t": "fisk",
+       "n": "Lax wallenbergare med hummersås, marinerade räkor och gröna ärtor",
+       "en": "Salmon wallenbergare (salmon patty) with lobster sauce, marinated shrimp and green peas"
+      },
+      {
+       "t": "kott",
+       "n": "Brässerad kycklingfilé med kantarellsås, frästa haricot verts och stekt potatis/ris",
+       "en": "Braised chicken fillet with chanterelle sauce, sautéed haricots verts and fried potatoes/rice"
+      },
+      {
+       "t": "kott",
+       "n": "Spaghetti carbonara med äggula och grana padano",
+       "en": "Spaghetti carbonara with egg yolk and grana padano"
+      },
+      {
+       "t": "veg",
+       "n": "Stekt halloumi med myntayoghurt, mixsallad och stekt potatis",
+       "en": "Fried halloumi with mint yoghurt, mixed salad and fried potatoes"
+      }
+     ],
+     "extra": "Dagens extra: Bredbars hemlagade äppelpaj och vaniljsås. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145 kr.",
+     "extra_en": "Today's extra: Bredbar's homemade apple pie with vanilla sauce. Tip: Health plate with chicken/falafel, hummus, mint yoghurt, egg, pomegranate etc., 145 SEK."
     }
    }
   },
@@ -542,6 +573,22 @@
      ],
      "extra": "Dagens tips: pankopanerad kummel",
      "extra_en": "Today's tip: panko-breaded hake"
+    },
+    "2026-12-18": {
+     "dishes": [
+      {
+       "t": "fisk",
+       "n": "Laxfärsburgare med brichebröd, mango och chilimajonnäs",
+       "en": "Salmon burger with brioche bread, mango and chili mayo"
+      },
+      {
+       "t": "kott",
+       "n": "Fläskschnitzel med kryddsmör, citron",
+       "en": "Pork schnitzel with herb butter and lemon"
+      }
+     ],
+     "extra": "Dagens tips: laxfärsburgare",
+     "extra_en": "Today's tip: salmon burger"
     }
    }
   },
