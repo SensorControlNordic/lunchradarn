@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:44:35+01:00",
+ "updated": "2026-12-18T09:44:43+01:00",
  "week": 51,
  "restaurants": {
   "bredbar": {
@@ -142,24 +142,24 @@
        "en": "Bredbar's schnitzel served with onion and anchovy mix, béarnaise, red wine sauce and fried potatoes"
       },
       {
+       "t": "kott",
+       "n": "Glaserade kåldolmar med gräddsås, lingon och mos",
+       "en": "Glazed kåldolmar (Swedish cabbage rolls) with cream sauce, lingonberries and mashed potatoes"
+      },
+      {
+       "t": "kott",
+       "n": "Brässerad kycklingfilé med rödpestosås, pinjenötter och stekt potatis/ris",
+       "en": "Braised chicken fillet with red pesto sauce, pine nuts and fried potatoes/rice"
+      },
+      {
        "t": "fisk",
-       "n": "Lax wallenbergare med hummersås, marinerade räkor och gröna ärtor",
-       "en": "Salmon wallenbergare (salmon patty) with lobster sauce, marinated shrimp and green peas"
-      },
-      {
-       "t": "kott",
-       "n": "Brässerad kycklingfilé med kantarellsås, frästa haricot verts och stekt potatis/ris",
-       "en": "Braised chicken fillet with chanterelle sauce, sautéed haricots verts and fried potatoes/rice"
-      },
-      {
-       "t": "kott",
-       "n": "Spaghetti carbonara med äggula och grana padano",
-       "en": "Spaghetti carbonara with egg yolk and grana padano"
+       "n": "Ugnsbakad laxfilé med skagenröra och dillslungad potatis",
+       "en": "Oven-baked salmon fillet with skagenröra (Swedish prawn and mayonnaise salad) and dill-tossed potatoes"
       },
       {
        "t": "veg",
-       "n": "Stekt halloumi med myntayoghurt, mixsallad och stekt potatis",
-       "en": "Fried halloumi with mint yoghurt, mixed salad and fried potatoes"
+       "n": "Zucchinibiffar med myntayoghurt, mixsallad och stekt potatis",
+       "en": "Zucchini patties with mint yoghurt, mixed salad and fried potatoes"
       }
      ],
      "extra": "Dagens extra: Bredbars hemlagade äppelpaj och vaniljsås. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145 kr.",
