@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:43:44+01:00",
+ "updated": "2026-12-18T07:43:48+01:00",
  "week": 51,
  "restaurants": {
   "bredbar": {
@@ -585,6 +585,11 @@
        "t": "kott",
        "n": "Fläskschnitzel med kryddsmör, citron",
        "en": "Pork schnitzel with herb butter and lemon"
+      },
+      {
+       "t": "kott",
+       "n": "Apelsin och ingefärsstekt fläsksida med korean blackpeppersås",
+       "en": "Orange and ginger roasted pork belly with Korean black pepper sauce"
       }
      ],
      "extra": "Dagens tips: laxfärsburgare",
