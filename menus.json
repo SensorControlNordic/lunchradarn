@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:31:42+01:00",
+ "updated": "2026-12-18T15:26:29+01:00",
  "week": 51,
  "restaurants": {
   "bredbar": {
@@ -168,7 +168,8 @@
    }
   },
   "matronan": {
-   "status": "ok",
+   "status": "fel",
+   "note": "fel vecka på sidan (v. 52)",
    "days": {
     "2026-12-14": {
      "dishes": [
@@ -268,7 +269,8 @@
    }
   },
   "bramat": {
-   "status": "ok",
+   "status": "fel",
+   "note": "fel vecka på sidan (v. 52, 2)",
    "days": {
     "2026-12-14": {
      "dishes": [
@@ -598,7 +600,8 @@
    }
   },
   "lillaangel": {
-   "status": "ok",
+   "status": "fel",
+   "note": "(Caused by NewConnectionError(\"HTTPSConnection(host='www.lillaangel.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
    "days": {
     "2026-12-15": {
      "dishes": [
