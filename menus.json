@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T06:43:52+01:00",
+ "updated": "2026-12-21T07:43:47+01:00",
  "week": 52,
  "restaurants": {
   "bredbar": {
@@ -195,9 +195,82 @@
    }
   },
   "greven": {
-   "status": "fel",
-   "note": "hittade inga rätter för denna vecka",
-   "days": {}
+   "status": "ok",
+   "days": {
+    "2026-12-21": {
+     "dishes": [
+      {
+       "t": "veg",
+       "n": "Mozzarella och tomatpaj med tzatziki och grönkålsallad",
+       "en": "Mozzarella and tomato pie with tzatziki and kale salad"
+      },
+      {
+       "t": "fisk",
+       "n": "Stekt dubbelpanerad kummelfilè med västkuströra, citron och dillrostad potatis",
+       "en": "Fried double-breaded hake fillet with västkuströra (Swedish west coast seafood salad), lemon and dill-roasted potatoes"
+      },
+      {
+       "t": "kott",
+       "n": "Ungersk biffgulasch med saltgurka, creme fraiche och örtkrossad potatis",
+       "en": "Hungarian beef goulash with pickled cucumber, crème fraîche and herb-crushed potatoes"
+      }
+     ],
+     "extra": "Flera sallader varje dag",
+     "extra_en": "Several salads every day"
+    },
+    "2026-12-22": {
+     "dishes": [
+      {
+       "t": "veg",
+       "n": "Mozzarella och tomatpaj med tzatziki och grönkålsallad",
+       "en": "Mozzarella and tomato pie with tzatziki and kale salad"
+      },
+      {
+       "t": "fisk",
+       "n": "Ugnsbakad lättgravad laxfilè med risotto och citrusbuljong",
+       "en": "Oven-baked lightly cured salmon fillet with risotto and citrus broth"
+      },
+      {
+       "t": "kott",
+       "n": "Bacon/cheeseburgare med bbqdressing och pommes",
+       "en": "Bacon/cheeseburger with BBQ dressing and fries"
+      }
+     ],
+     "extra": "Flera sallader varje dag",
+     "extra_en": "Several salads every day"
+    },
+    "2026-12-23": {
+     "dishes": [
+      {
+       "t": "veg",
+       "n": "Stängt",
+       "en": "Closed"
+      },
+      {
+       "t": "kott",
+       "n": "Stängt",
+       "en": "Closed"
+      },
+      {
+       "t": "kott",
+       "n": "Stängt",
+       "en": "Closed"
+      },
+      {
+       "t": "kott",
+       "n": "Tors",
+       "en": "Thu"
+      },
+      {
+       "t": "kott",
+       "n": "Fred",
+       "en": "Fri"
+      }
+     ],
+     "extra": "Flera sallader varje dag",
+     "extra_en": "Several salads every day"
+    }
+   }
   },
   "kitchenclub": {
    "status": "ok",
