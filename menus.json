@@ -1,11 +1,37 @@
 {
- "updated": "2026-12-21T07:43:47+01:00",
+ "updated": "2026-12-21T08:44:16+01:00",
  "week": 52,
  "restaurants": {
   "bredbar": {
-   "status": "fel",
-   "note": "hittade inga rätter",
-   "days": {}
+   "status": "ok",
+   "days": {
+    "2026-12-21": {
+     "dishes": [
+      {
+       "t": "kott",
+       "n": "Pljekavica med ajvar, rödlök, gräddfil, rödvinsås och rösti",
+       "en": "Pljekavica (Balkan minced-meat patty) with ajvar, red onion, sour cream, red wine sauce and rösti"
+      },
+      {
+       "t": "kott",
+       "n": "Mix-grill med kycklingfilé, bacon och fläsknoisett, stekt potatis, bea och rödvinsås",
+       "en": "Mixed grill with chicken fillet, bacon and pork noisette, fried potatoes, bearnaise and red wine sauce"
+      },
+      {
+       "t": "fisk",
+       "n": "Stekt panerad spättafilé med remouladsås och dillslungad potatis",
+       "en": "Fried breaded plaice fillet with remoulade sauce and dill-tossed potatoes"
+      },
+      {
+       "t": "veg",
+       "n": "Färsk fylld ricotta och spenat tortellini med tomatsås, pinjenötter och grana padano",
+       "en": "Fresh filled ricotta and spinach tortellini with tomato sauce, pine nuts and grana padano"
+      }
+     ],
+     "extra": "Dagens extra: IDAG BJUDS DET PÅ BREDBARS HEMLAGADE MJUKA KAKOR. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145kr.",
+     "extra_en": "Extra today: TODAY BREDBAR'S HOMEMADE SOFT CAKES ARE ON THE HOUSE. Tip: Health plate with chicken/falafel, hummus, mint yoghurt, egg, pomegranate etc., 145 SEK."
+    }
+   }
   },
   "matronan": {
    "status": "ok",
