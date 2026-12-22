@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:43:51+01:00",
+ "updated": "2026-12-22T09:43:43+01:00",
  "week": 52,
  "restaurants": {
   "bredbar": {
@@ -54,9 +54,9 @@
        "en": "Beef stroganoff with sour cream, basmati rice and pickled cucumber"
       },
       {
-       "t": "fisk",
-       "n": "Ugnsbakad färsk koljafilé med skirat smör, kapris, rödbetor och mos",
-       "en": "Oven-baked fresh haddock fillet with melted butter, capers, beetroot and mash"
+       "t": "kott",
+       "n": "Lasagne \"al forno\" med tomatsås, grana padano",
+       "en": "Lasagne \"al forno\" with tomato sauce, grana padano"
       },
       {
        "t": "veg",
