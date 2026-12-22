@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:40:28+01:00",
+ "updated": "2026-12-22T06:43:51+01:00",
  "week": 52,
  "restaurants": {
   "bredbar": {
@@ -35,6 +35,37 @@
      ],
      "extra": "Dagens extra: IDAG BJUDS DET PÅ BREDBARS HEMLAGADE MJUKA KAKOR. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145kr.",
      "extra_en": "Extra today: TODAY BREDBAR'S HOMEMADE SOFT CAKES ARE ON THE HOUSE. Tip: Health plate with chicken/falafel, hummus, mint yoghurt, egg, pomegranate etc., 145 SEK."
+    },
+    "2026-12-22": {
+     "dishes": [
+      {
+       "t": "kott",
+       "n": "Raggmunk och fläsk serveras med lingon - alternativt löksås och kokt potatis",
+       "en": "Raggmunk (Swedish potato pancake) with pork, served with lingonberries – or onion sauce and boiled potatoes"
+      },
+      {
+       "t": "fisk",
+       "n": "Ugnsbakad färsk koljafilé med hummersås, marinerade räkor och mos",
+       "en": "Oven-baked fresh haddock fillet with lobster sauce, marinated shrimp and mash"
+      },
+      {
+       "t": "kott",
+       "n": "Biff stroganoff med gräddfil, basmatiris och saltgurka",
+       "en": "Beef stroganoff with sour cream, basmati rice and pickled cucumber"
+      },
+      {
+       "t": "fisk",
+       "n": "Ugnsbakad färsk koljafilé med skirat smör, kapris, rödbetor och mos",
+       "en": "Oven-baked fresh haddock fillet with melted butter, capers, beetroot and mash"
+      },
+      {
+       "t": "veg",
+       "n": "* Halloumi raggmunk serveras med lingonkeso och mixsallad",
+       "en": "* Halloumi raggmunk (Swedish potato pancake) served with lingonberry cottage cheese and mixed salad"
+      }
+     ],
+     "extra": "Dagens extra: IDAG BJUDS DET PÅ BREDBARS HEMLAGADE MJUKA KAKOR. Tips: Hälsotallrik med kyckling/falafel, hummus, mynta yoghurt, ägg, granatäpple m.m, 145 kr.",
+     "extra_en": "Today's extra: TODAY BREDBAR TREATS YOU TO HOMEMADE SOFT COOKIES. Tip: Health plate with chicken/falafel, hummus, mint yoghurt, egg, pomegranate etc., 145 SEK."
     }
    }
   },
@@ -326,6 +357,15 @@
      ],
      "extra": "Dagens tips: pasta Bolognese",
      "extra_en": "Today's tip: pasta Bolognese"
+    },
+    "2026-12-22": {
+     "dishes": [
+      {
+       "t": "kott",
+       "n": "Kockens val",
+       "en": "Chef's choice"
+      }
+     ]
     }
    }
   },
