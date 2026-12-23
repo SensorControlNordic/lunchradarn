@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:44:01+01:00",
+ "updated": "2026-12-23T08:43:55+01:00",
  "week": 52,
  "restaurants": {
   "bredbar": {
@@ -406,7 +406,7 @@
   },
   "lillaangel": {
    "status": "fel",
-   "note": "(Caused by NewConnectionError(\"HTTPSConnection(host='www.lillaangel.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+   "note": "fel vecka på sidan (v. 51)",
    "days": {}
   }
  }
