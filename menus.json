@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:37:17+01:00",
+ "updated": "2026-12-29T06:43:46+01:00",
  "week": 53,
  "restaurants": {
   "bredbar": {
@@ -98,6 +98,15 @@
    "status": "ok",
    "days": {
     "2026-12-28": {
+     "dishes": [
+      {
+       "t": "kott",
+       "n": "TKC Solna med få hjälp",
+       "en": "TKC Solna with little help"
+      }
+     ]
+    },
+    "2026-12-29": {
      "dishes": [
       {
        "t": "kott",
